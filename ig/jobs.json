@@ -1,34 +1,14 @@
 {
-  "updated": "2026-11-30T07:30:04-06:00",
-  "updated_label": "2026-11-30 7:30 AM CT",
+  "updated": "2026-12-01T07:30:28-06:00",
+  "updated_label": "2026-12-01 7:30 AM CT",
   "count": 106,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
-  "skipped": [
-    {
-      "job_id": "QFSks5gHszY=",
-      "label": "Montgomery TX CSR",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
-      "job_id": "kCFUuWh8EqU=",
-      "label": "Nashville TN CSR",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
-      "job_id": "AQgohs-Olwk=",
-      "label": "Montgomery TX Sales",
-      "reason": "redirect:https://staffmyagency.com/"
-    },
-    {
-      "job_id": "3K0A5hfkD4M=",
-      "label": "Fenton MI Sales",
-      "reason": "redirect:https://staffmyagency.com/"
-    }
-  ],
+  "skipped": [],
   "excluded_ids": [
     "0UoPhvI5y8I=",
     "2pOJ7I69UPI=",
+    "3K0A5hfkD4M=",
     "4c2Jx8_0NMY=",
     "4qfvrFk0bio=",
     "4wFO-wmH0f4=",
@@ -42,6 +22,7 @@
     "6jS7-BkC1S8=",
     "9NtEiwXaWy8=",
     "9pnIoLVE8NY=",
+    "AQgohs-Olwk=",
     "A_5vTFOXGck=",
     "Akhn0iiynhQ=",
     "DLwM-mH_Vjk=",
@@ -67,6 +48,8 @@
     "NpU0MLsXmy8=",
     "ONZeYGSshpg=",
     "OflVjeN4a4E=",
+    "PMfuGooeMpU=",
+    "QFSks5gHszY=",
     "RgrrSWJDnRg=",
     "Rz3eXhQg7DU=",
     "S2V9XN6d3GA=",
@@ -87,6 +70,7 @@
     "_KlOKEd_r-k=",
     "aknnR5lwO0M=",
     "axH2H5Y93Aw=",
+    "b-jz_fo7Py4=",
     "b3arroGz9DQ=",
     "bu_GE8is56E=",
     "cQWvexp2XY8=",
@@ -105,6 +89,7 @@
     "hsMMd3gsM4Y=",
     "hzut9EUj3RA=",
     "jiVc1ZZ9Rm0=",
+    "kCFUuWh8EqU=",
     "kv4tp_9q_EY=",
     "loYNRJtHsaE=",
     "mGtVkwOATTQ=",
@@ -138,6 +123,19 @@
   ],
   "jobs": [
     {
+      "job_id": "5ODuA7CzX9k=",
+      "label": "Maple Grove MN Sales",
+      "title": "Sales Representative",
+      "city": "Maple Grove",
+      "state": "MN",
+      "slug": "maple-grove-mn-farmers-sales-rep",
+      "job_page": "https://insurancecareershub.com/j/maple-grove-mn-farmers-sales-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/5ODuA7CzX9k=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-30",
+      "ig_url": "pending-permalink",
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "Tdm0B4SiZtA=",
       "label": "Peoria AZ Sales",
       "title": "Insurance Sales Representative",
@@ -147,20 +145,7 @@
       "job_page": "https://insurancecareershub.com/j/peoria-az-farmers-sales-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Tdm0B4SiZtA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-30",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "d3nA3qNNFL0=",
-      "label": "Boca Raton FL CSR",
-      "title": "Customer Service Rep Insurance CSR",
-      "city": "Boca Raton",
-      "state": "FL",
-      "slug": "boca-raton-fl-insurance-csr",
-      "job_page": "https://insurancecareershub.com/j/boca-raton-fl-insurance-csr/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/d3nA3qNNFL0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-30",
-      "ig_url": null,
+      "ig_url": "pending-permalink",
       "open_check": "apply_now"
     },
     {
@@ -173,20 +158,20 @@
       "job_page": "https://insurancecareershub.com/j/mesa-az-farmers-sales-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/9aC5j8UgDBY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-30",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/DgXjwwKDHMT/",
       "open_check": "apply_now"
     },
     {
-      "job_id": "5ODuA7CzX9k=",
-      "label": "Maple Grove MN Sales",
-      "title": "Sales Representative",
-      "city": "Maple Grove",
-      "state": "MN",
-      "slug": "maple-grove-mn-farmers-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/maple-grove-mn-farmers-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/5ODuA7CzX9k=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-27",
-      "ig_url": null,
+      "job_id": "d3nA3qNNFL0=",
+      "label": "Boca Raton FL CSR",
+      "title": "Customer Service Rep Insurance CSR",
+      "city": "Boca Raton",
+      "state": "FL",
+      "slug": "boca-raton-fl-insurance-csr",
+      "job_page": "https://insurancecareershub.com/j/boca-raton-fl-insurance-csr/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/d3nA3qNNFL0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-30",
+      "ig_url": "https://www.instagram.com/p/DgXhSHCD2fY/",
       "open_check": "apply_now"
     },
     {
@@ -476,19 +461,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -510,6 +482,19 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1518,6 +1503,17 @@
   ],
   "job_pages": [
     {
+      "job_id": "5ODuA7CzX9k=",
+      "slug": "maple-grove-mn-farmers-sales-rep",
+      "url": "https://insurancecareershub.com/j/maple-grove-mn-farmers-sales-rep/",
+      "filled": false,
+      "label": "Maple Grove MN Sales",
+      "title": "Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/maple-grove-mn-farmers-sales-rep.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/5ODuA7CzX9k=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-11-30"
+    },
+    {
       "job_id": "Tdm0B4SiZtA=",
       "slug": "peoria-az-farmers-sales-rep",
       "url": "https://insurancecareershub.com/j/peoria-az-farmers-sales-rep/",
@@ -1526,17 +1522,6 @@
       "title": "Insurance Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/peoria-az-farmers-sales-rep.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Tdm0B4SiZtA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-11-30"
-    },
-    {
-      "job_id": "d3nA3qNNFL0=",
-      "slug": "boca-raton-fl-insurance-csr",
-      "url": "https://insurancecareershub.com/j/boca-raton-fl-insurance-csr/",
-      "filled": false,
-      "label": "Boca Raton FL CSR",
-      "title": "Customer Service Rep Insurance CSR",
-      "og_image": "https://insurancecareershub.com/assets/jobs/boca-raton-fl-insurance-csr.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/d3nA3qNNFL0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-11-30"
     },
     {
@@ -1551,15 +1536,15 @@
       "date": "2026-11-30"
     },
     {
-      "job_id": "5ODuA7CzX9k=",
-      "slug": "maple-grove-mn-farmers-sales-rep",
-      "url": "https://insurancecareershub.com/j/maple-grove-mn-farmers-sales-rep/",
+      "job_id": "d3nA3qNNFL0=",
+      "slug": "boca-raton-fl-insurance-csr",
+      "url": "https://insurancecareershub.com/j/boca-raton-fl-insurance-csr/",
       "filled": false,
-      "label": "Maple Grove MN Sales",
-      "title": "Sales Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/maple-grove-mn-farmers-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/5ODuA7CzX9k=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-11-27"
+      "label": "Boca Raton FL CSR",
+      "title": "Customer Service Rep Insurance CSR",
+      "og_image": "https://insurancecareershub.com/assets/jobs/boca-raton-fl-insurance-csr.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/d3nA3qNNFL0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-11-30"
     },
     {
       "job_id": "pLvl1QGR8WA=",
@@ -2550,28 +2535,6 @@
       "og_image": "https://insurancecareershub.com/assets/jobs/longmont-co.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/1FY0Q_Eu0p8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-11-05"
-    },
-    {
-      "job_id": "AQgohs-Olwk=",
-      "slug": "montgomery-tx",
-      "url": "https://insurancecareershub.com/j/montgomery-tx/",
-      "filled": true,
-      "label": "Montgomery TX Sales",
-      "title": "Property and Casualty Insurance Sales Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/montgomery-tx.jpg",
-      "fb_tracked": "",
-      "date": "2026-11-04"
-    },
-    {
-      "job_id": "3K0A5hfkD4M=",
-      "slug": "fenton-mi",
-      "url": "https://insurancecareershub.com/j/fenton-mi/",
-      "filled": true,
-      "label": "Fenton MI Sales",
-      "title": "Insurance Sales Assistant",
-      "og_image": "https://insurancecareershub.com/assets/jobs/fenton-mi.jpg",
-      "fb_tracked": "",
-      "date": "2026-11-04"
     },
     {
       "job_id": "idfYo3Fqd_s=",
