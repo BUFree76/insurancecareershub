@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T07:46:30-06:00",
-  "updated_label": "2026-12-04 7:46 AM CT",
-  "count": 123,
+  "updated": "2026-12-04T07:47:52-06:00",
+  "updated_label": "2026-12-04 7:47 AM CT",
+  "count": 129,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [],
@@ -130,6 +130,84 @@
   ],
   "jobs": [
     {
+      "job_id": "_bBO6Cobejs=",
+      "label": "Roeland Park KS Account Rep",
+      "title": "Account Representative",
+      "city": "Roeland Park",
+      "state": "KS",
+      "slug": "roeland-park-ks-account-representative",
+      "job_page": "https://insurancecareershub.com/j/roeland-park-ks-account-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_bBO6Cobejs=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-04",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "ldjWdaPfKdI=",
+      "label": "Littleton CO Sales",
+      "title": "Sales Representative",
+      "city": "Littleton",
+      "state": "CO",
+      "slug": "littleton-co-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/littleton-co-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/ldjWdaPfKdI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-04",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "QDfIwFlx9o0=",
+      "label": "Strongsville OH Account Rep",
+      "title": "Insurance Account Manager",
+      "city": "Strongsville",
+      "state": "OH",
+      "slug": "strongsville-oh-insurance-account-manager",
+      "job_page": "https://insurancecareershub.com/j/strongsville-oh-insurance-account-manager/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/QDfIwFlx9o0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-04",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "Ns4Psj-fBwg=",
+      "label": "Mission Viejo CA Office Manager Insurance",
+      "title": "Office Manager \u2013 Insurance Agency",
+      "city": "Mission Viejo",
+      "state": "CA",
+      "slug": "mission-viejo-ca-office-manager",
+      "job_page": "https://insurancecareershub.com/j/mission-viejo-ca-office-manager/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Ns4Psj-fBwg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-04",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "aSaW9lo7JGI=",
+      "label": "Fort Collins CO Insurance Agent",
+      "title": "Insurance Agent",
+      "city": "Fort Collins",
+      "state": "CO",
+      "slug": "fort-collins-co-insurance-agent",
+      "job_page": "https://insurancecareershub.com/j/fort-collins-co-insurance-agent/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/aSaW9lo7JGI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-04",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "GDW0xEyigZ4=",
+      "label": "Cincinnati OH Sales",
+      "title": "Insurance Sales Representative",
+      "city": "Cincinnati",
+      "state": "OH",
+      "slug": "cincinnati-oh-insurance-sales-rep",
+      "job_page": "https://insurancecareershub.com/j/cincinnati-oh-insurance-sales-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/GDW0xEyigZ4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-04",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "45Lo5Roos58=",
       "label": "Clearwater FL Account Rep",
       "title": "Insurance Account Representative",
@@ -166,7 +244,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/-yU-q1pQfbU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-03",
       "ig_url": "https://www.instagram.com/p/DgfoZTZjVgo/",
-      "open_check": "apply_now_recheck"
+      "open_check": "apply_now"
     },
     {
       "job_id": "YtjBZPNRVak=",
@@ -702,19 +780,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -728,14 +793,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -749,6 +814,19 @@
       "slug": "sylvania-oh-commercial-sales",
       "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1730,6 +1808,72 @@
     }
   ],
   "job_pages": [
+    {
+      "job_id": "_bBO6Cobejs=",
+      "slug": "roeland-park-ks-account-representative",
+      "url": "https://insurancecareershub.com/j/roeland-park-ks-account-representative/",
+      "filled": false,
+      "label": "Roeland Park KS Account Rep",
+      "title": "Account Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/roeland-park-ks-account-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/_bBO6Cobejs=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-04"
+    },
+    {
+      "job_id": "ldjWdaPfKdI=",
+      "slug": "littleton-co-sales-representative",
+      "url": "https://insurancecareershub.com/j/littleton-co-sales-representative/",
+      "filled": false,
+      "label": "Littleton CO Sales",
+      "title": "Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/littleton-co-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/ldjWdaPfKdI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-04"
+    },
+    {
+      "job_id": "QDfIwFlx9o0=",
+      "slug": "strongsville-oh-insurance-account-manager",
+      "url": "https://insurancecareershub.com/j/strongsville-oh-insurance-account-manager/",
+      "filled": false,
+      "label": "Strongsville OH Account Rep",
+      "title": "Insurance Account Manager",
+      "og_image": "https://insurancecareershub.com/assets/jobs/strongsville-oh-insurance-account-manager.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/QDfIwFlx9o0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-04"
+    },
+    {
+      "job_id": "Ns4Psj-fBwg=",
+      "slug": "mission-viejo-ca-office-manager",
+      "url": "https://insurancecareershub.com/j/mission-viejo-ca-office-manager/",
+      "filled": false,
+      "label": "Mission Viejo CA Office Manager Insurance",
+      "title": "Office Manager \u2013 Insurance Agency",
+      "og_image": "https://insurancecareershub.com/assets/jobs/mission-viejo-ca-office-manager.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Ns4Psj-fBwg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-04"
+    },
+    {
+      "job_id": "aSaW9lo7JGI=",
+      "slug": "fort-collins-co-insurance-agent",
+      "url": "https://insurancecareershub.com/j/fort-collins-co-insurance-agent/",
+      "filled": false,
+      "label": "Fort Collins CO Insurance Agent",
+      "title": "Insurance Agent",
+      "og_image": "https://insurancecareershub.com/assets/jobs/fort-collins-co-insurance-agent.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/aSaW9lo7JGI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-04"
+    },
+    {
+      "job_id": "GDW0xEyigZ4=",
+      "slug": "cincinnati-oh-insurance-sales-rep",
+      "url": "https://insurancecareershub.com/j/cincinnati-oh-insurance-sales-rep/",
+      "filled": false,
+      "label": "Cincinnati OH Sales",
+      "title": "Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/cincinnati-oh-insurance-sales-rep.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/GDW0xEyigZ4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-04"
+    },
     {
       "job_id": "45Lo5Roos58=",
       "slug": "clearwater-fl-insurance-account-rep",
