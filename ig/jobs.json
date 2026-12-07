@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-07T12:38:07-06:00",
-  "updated_label": "2026-12-07 12:38 PM CT",
-  "count": 135,
+  "updated": "2026-12-07T14:01:32-06:00",
+  "updated_label": "2026-12-07 2:01 PM CT",
+  "count": 143,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [],
   "excluded_ids": [
+    "(daily ICH cleanup summary)",
     "0UoPhvI5y8I=",
     "2pOJ7I69UPI=",
     "3K0A5hfkD4M=",
@@ -17,7 +18,6 @@
     "5IgMg0sqJqk=",
     "5hCKQgQbuQ8=",
     "6APsVvBrovw=",
-    "6ATukrFwLHM=",
     "6g31p0cnvmI=",
     "6jS7-BkC1S8=",
     "9NE_6iw6fYc=",
@@ -40,6 +40,7 @@
     "InyEX24IoYw=",
     "IzP3AZ350MI=",
     "J0Fo88ikfEQ=",
+    "J9quGM0v2SY=",
     "JDRD86CxLbY=",
     "JNUnOtz_cmM=",
     "KE_e1ueq_Z4=",
@@ -55,8 +56,10 @@
     "OflVjeN4a4E=",
     "PMfuGooeMpU=",
     "QFSks5gHszY=",
+    "RWFQ5Pq6C5Q=",
     "RgrrSWJDnRg=",
     "Rz3eXhQg7DU=",
+    "S-0r23Wpm5c=",
     "S2V9XN6d3GA=",
     "SGA_9YOHHW0=",
     "SSAeDFSSHn0=",
@@ -65,7 +68,6 @@
     "VE1x6ny7NPk=",
     "VEj8u5l9W_4=",
     "VJGaktnHK18=",
-    "Wthvn2KrYZo=",
     "XilO2zJZOX8=",
     "XnljGkKQ4LM=",
     "Y6ep-CjRoPE=",
@@ -77,7 +79,6 @@
     "axH2H5Y93Aw=",
     "b-jz_fo7Py4=",
     "b3arroGz9DQ=",
-    "bu_GE8is56E=",
     "cQWvexp2XY8=",
     "cmctPmYmyMI=",
     "cr4jPKxpxhM=",
@@ -90,7 +91,6 @@
     "h1lYxkLZkgI=",
     "h3YYi4LHDgw=",
     "hHl-xBu48IQ=",
-    "haKqlA_ANxw=",
     "hsMMd3gsM4Y=",
     "hzut9EUj3RA=",
     "idfYo3Fqd_s=",
@@ -128,12 +128,130 @@
     "wPHDMh5USfM=",
     "wSA_0X4OBAs=",
     "w_lOaqEF4qk=",
+    "wci2lWqbjPk=",
     "xvx0GYEaTvA=",
     "yua0fwJaO5w=",
     "zELYTMvTeco=",
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "_Z92VNKuj1o=",
+      "label": "Tempe AZ CSR",
+      "title": "",
+      "city": "Tempe",
+      "state": "AZ",
+      "slug": "role-z92vnk",
+      "job_page": "https://insurancecareershub.com/j/role-z92vnk/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_Z92VNKuj1o=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "bu_GE8is56E=",
+      "label": "Ft. Lauderdale FL Bilingual",
+      "title": "",
+      "city": "Ft. Lauderdale",
+      "state": "FL",
+      "slug": "role-buge8i",
+      "job_page": "https://insurancecareershub.com/j/role-buge8i/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/bu_GE8is56E=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "AehBsynEhSk=",
+      "label": "Plantation FL Sales Trainee",
+      "title": "",
+      "city": "Jessica Alvarez - State Farm Agency in Plantation",
+      "state": "FL",
+      "slug": "role-aehbsy",
+      "job_page": "https://insurancecareershub.com/j/role-aehbsy/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qfSGTFTqF0I=",
+      "label": "Pembroke Pines FL Sales",
+      "title": "",
+      "city": "Entry-Level Insurance SalesKay Riordan - State Farm Agency in Pembroke Pines",
+      "state": "FL",
+      "slug": "role-qfsgtf",
+      "job_page": "https://insurancecareershub.com/j/role-qfsgtf/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qfSGTFTqF0I=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "GkzCrH7PqN8=",
+      "label": "Chicago IL Bilingual AM",
+      "title": "",
+      "city": "Norhwest Chicago",
+      "state": "IL",
+      "slug": "role-gkzcrh",
+      "job_page": "https://insurancecareershub.com/j/role-gkzcrh/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/GkzCrH7PqN8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "fENwFzsp1mw=",
+      "label": "Chicago IL Bilingual Polish",
+      "title": "",
+      "city": "Chicago",
+      "state": "IL",
+      "slug": "role-fenwfz",
+      "job_page": "https://insurancecareershub.com/j/role-fenwfz/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/fENwFzsp1mw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "TIE-qgaNLCc=",
+      "label": "Atlanta GA CSR",
+      "title": "",
+      "city": "Award winning agency in Atlanta",
+      "state": "GA",
+      "slug": "role-tieqga",
+      "job_page": "https://insurancecareershub.com/j/role-tieqga/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/TIE-qgaNLCc=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "hThzq7IUmc0=",
+      "label": "Suwanee GA CSR",
+      "title": "",
+      "city": "Must be able to make the commute to our agency location in Suwanee",
+      "state": "GA",
+      "slug": "role-hthzq7",
+      "job_page": "https://insurancecareershub.com/j/role-hthzq7/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/hThzq7IUmc0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "uA9n7uVnCKg=",
+      "label": "Garden City NY Bilingual",
+      "title": "",
+      "city": "Garden City",
+      "state": "NY",
+      "slug": "role-ua9n7u",
+      "job_page": "https://insurancecareershub.com/j/role-ua9n7u/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/uA9n7uVnCKg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
     {
       "job_id": "OMtuLm-PhWM=",
       "label": "Springfield MA Customer Experience &",
@@ -863,14 +981,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -889,19 +1007,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -910,6 +1015,19 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1019,19 +1137,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "J9quGM0v2SY=",
-      "label": "Cincinnati OH Customer Retention Specialist",
-      "title": "Customer Retention Specialist",
-      "city": "Cincinnati",
-      "state": "OH",
-      "slug": "cincinnati-oh-customer-retention",
-      "job_page": "https://insurancecareershub.com/j/cincinnati-oh-customer-retention/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/J9quGM0v2SY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-19",
-      "ig_url": "https://www.instagram.com/p/Df7QQuqFyyB/",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "8-lMH6QVwa8=",
       "label": "Cincinnati OH Front Office Social",
       "title": "Front Office / Social Media Marketing",
@@ -1097,6 +1202,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "Wthvn2KrYZo=",
+      "label": "Davie FL Receptionist",
+      "title": "Customer Service / Receptionist",
+      "city": "Davie",
+      "state": "FL",
+      "slug": "davie-fl-receptionist",
+      "job_page": "https://insurancecareershub.com/j/davie-fl-receptionist/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Wthvn2KrYZo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-16",
+      "ig_url": "https://www.instagram.com/p/DfzxGAwl8PH/",
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "-eFKB1T1OYg=",
       "label": "Abilene TX Sales",
       "title": "Entry Level Sales",
@@ -1107,6 +1225,19 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/-eFKB1T1OYg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-13",
       "ig_url": "https://www.instagram.com/p/DfsBms4F5Ka/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "haKqlA_ANxw=",
+      "label": "Phoenix AZ CSR",
+      "title": "Customer Service Representative \u2013 State Farm Agent Team Member",
+      "city": "Phoenix",
+      "state": "AZ",
+      "slug": "phoenix-az",
+      "job_page": "https://insurancecareershub.com/j/phoenix-az/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/haKqlA_ANxw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-13",
+      "ig_url": "https://www.instagram.com/p/DfrwXazl1xc/",
       "open_check": "apply_now"
     },
     {
@@ -1267,7 +1398,7 @@
     },
     {
       "job_id": "8dbu33pY_wU=",
-      "label": "Peoria AZ Sales",
+      "label": "Peoria AZ Sales Team",
       "title": "Insurance Sales Representative \u2013 State Farm Agent Team Member",
       "city": "Peoria",
       "state": "AZ",
@@ -1488,7 +1619,7 @@
     },
     {
       "job_id": "m2aIQn1lQrI=",
-      "label": "Boca Raton FL CSR",
+      "label": "Boca Raton FL Telemarketing",
       "title": "Telemarketing / Customer Service",
       "city": "Boca Raton",
       "state": "FL",
@@ -1799,19 +1930,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "S-0r23Wpm5c=",
-      "label": "Auburn CA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Auburn",
-      "state": "CA",
-      "slug": "auburn-ca-financial",
-      "job_page": "https://insurancecareershub.com/j/auburn-ca-financial/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/S-0r23Wpm5c=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-10-29",
-      "ig_url": "https://www.instagram.com/p/DfF83wsF8HU/",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "1VNrXB87l9Y=",
       "label": "Colorado Springs CO CSR",
       "title": "Licensed Customer Service Representative",
@@ -1864,33 +1982,119 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "RWFQ5Pq6C5Q=",
-      "label": "Fort Collins CO Producer",
-      "title": "Insurance Sales Producer",
-      "city": "Fort Collins",
-      "state": "CO",
-      "slug": "fort-collins-co-producer-rwfq5p",
-      "job_page": "https://insurancecareershub.com/j/fort-collins-co-producer-rwfq5p/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/RWFQ5Pq6C5Q=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-10-28",
-      "ig_url": "https://www.instagram.com/p/DfCghjBl9ED",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "wci2lWqbjPk=",
-      "label": "Cottonwood Heights UT Role",
+      "job_id": "6ATukrFwLHM=",
+      "label": "Cumming GA Sales",
       "title": "",
-      "city": "Cottonwood Heights",
-      "state": "UT",
-      "slug": "cottonwood-heights-ut-role-wci2lw",
-      "job_page": "https://insurancecareershub.com/j/cottonwood-heights-ut-role-wci2lw/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wci2lWqbjPk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-10-28",
-      "ig_url": "https://www.instagram.com/p/DfCj9Q1F1Eu",
+      "city": "Cumming",
+      "state": "GA",
+      "slug": "role-6atukr",
+      "job_page": "https://insurancecareershub.com/j/role-6atukr/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/6ATukrFwLHM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-10-26",
+      "ig_url": "https://www.instagram.com/p/De-YkfQF1sh",
       "open_check": "apply_now"
     }
   ],
   "job_pages": [
+    {
+      "job_id": "_Z92VNKuj1o=",
+      "slug": "role-z92vnk",
+      "url": "https://insurancecareershub.com/j/role-z92vnk/",
+      "filled": false,
+      "label": "Tempe AZ Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/_Z92VNKuj1o=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "bu_GE8is56E=",
+      "slug": "role-buge8i",
+      "url": "https://insurancecareershub.com/j/role-buge8i/",
+      "filled": false,
+      "label": "Ft. Lauderdale FL Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/bu_GE8is56E=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "AehBsynEhSk=",
+      "slug": "role-aehbsy",
+      "url": "https://insurancecareershub.com/j/role-aehbsy/",
+      "filled": false,
+      "label": "Jessica Alvarez - State Farm Agency in Plantation FL Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "qfSGTFTqF0I=",
+      "slug": "role-qfsgtf",
+      "url": "https://insurancecareershub.com/j/role-qfsgtf/",
+      "filled": false,
+      "label": "Entry-Level Insurance SalesKay Riordan - State Farm Agency in Pembroke Pines FL Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/qfSGTFTqF0I=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "GkzCrH7PqN8=",
+      "slug": "role-gkzcrh",
+      "url": "https://insurancecareershub.com/j/role-gkzcrh/",
+      "filled": false,
+      "label": "Norhwest Chicago IL Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/GkzCrH7PqN8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "fENwFzsp1mw=",
+      "slug": "role-fenwfz",
+      "url": "https://insurancecareershub.com/j/role-fenwfz/",
+      "filled": false,
+      "label": "Chicago IL Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/fENwFzsp1mw=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "TIE-qgaNLCc=",
+      "slug": "role-tieqga",
+      "url": "https://insurancecareershub.com/j/role-tieqga/",
+      "filled": false,
+      "label": "Award winning agency in Atlanta GA Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/TIE-qgaNLCc=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "hThzq7IUmc0=",
+      "slug": "role-hthzq7",
+      "url": "https://insurancecareershub.com/j/role-hthzq7/",
+      "filled": false,
+      "label": "Must be able to make the commute to our agency location in Suwanee GA Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/hThzq7IUmc0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "uA9n7uVnCKg=",
+      "slug": "role-ua9n7u",
+      "url": "https://insurancecareershub.com/j/role-ua9n7u/",
+      "filled": false,
+      "label": "Garden City NY Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/uA9n7uVnCKg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
     {
       "job_id": "OMtuLm-PhWM=",
       "slug": "springfield-ma-customer-experience-relationship-specialist",
@@ -3520,17 +3724,6 @@
       "date": "2026-10-29"
     },
     {
-      "job_id": "S-0r23Wpm5c=",
-      "slug": "auburn-ca-financial",
-      "url": "https://insurancecareershub.com/j/auburn-ca-financial/",
-      "filled": false,
-      "label": "Auburn CA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/auburn-ca-financial.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/S-0r23Wpm5c=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-10-29"
-    },
-    {
       "job_id": "1VNrXB87l9Y=",
       "slug": "colorado-springs-co",
       "url": "https://insurancecareershub.com/j/colorado-springs-co/",
@@ -3586,26 +3779,15 @@
       "date": "2026-10-29"
     },
     {
-      "job_id": "RWFQ5Pq6C5Q=",
-      "slug": "fort-collins-co-producer-rwfq5p",
-      "url": "https://insurancecareershub.com/j/fort-collins-co-producer-rwfq5p/",
+      "job_id": "6ATukrFwLHM=",
+      "slug": "role-6atukr",
+      "url": "https://insurancecareershub.com/j/role-6atukr/",
       "filled": false,
-      "label": "Fort Collins CO Producer",
-      "title": "Insurance Sales Producer",
-      "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/RWFQ5Pq6C5Q=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-10-28"
-    },
-    {
-      "job_id": "wci2lWqbjPk=",
-      "slug": "role-wci2lw",
-      "url": "https://insurancecareershub.com/j/role-wci2lw/",
-      "filled": false,
-      "label": "Cottonwood Heights UT Role",
+      "label": "Cumming GA Role",
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/wci2lWqbjPk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-10-28"
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/6ATukrFwLHM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-10-26"
     }
   ]
 }
