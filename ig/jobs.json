@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T10:46:06-06:00",
-  "updated_label": "2026-12-04 10:46 AM CT",
+  "updated": "2026-12-07T08:48:10-06:00",
+  "updated_label": "2026-12-07 8:48 AM CT",
   "count": 129,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -40,6 +40,7 @@
     "InyEX24IoYw=",
     "IzP3AZ350MI=",
     "J0Fo88ikfEQ=",
+    "JDRD86CxLbY=",
     "JNUnOtz_cmM=",
     "KE_e1ueq_Z4=",
     "Kc92V5KS31I=",
@@ -118,6 +119,7 @@
     "sgB4SQ3BUv8=",
     "sqSgN_q1bpQ=",
     "sqiFZ7xHoAM=",
+    "uMCjHMoJ44g=",
     "uuy5d7HOvao=",
     "vFKl_IrChHk=",
     "vLPvFcp91GY=",
@@ -125,6 +127,7 @@
     "vx2fyr0JvIw=",
     "wPHDMh5USfM=",
     "wSA_0X4OBAs=",
+    "w_lOaqEF4qk=",
     "xvx0GYEaTvA=",
     "zELYTMvTeco=",
     "zVO1h7wAG88="
@@ -141,7 +144,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/QDfIwFlx9o0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-04",
       "ig_url": "ig_media_id:18134507995691360",
-      "open_check": "apply_now_recheck"
+      "open_check": "apply_now"
     },
     {
       "job_id": "GDW0xEyigZ4=",
@@ -781,6 +784,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -815,19 +831,6 @@
       "slug": "staten-island-ny-account-rep",
       "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
