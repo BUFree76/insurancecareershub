@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T14:01:32-06:00",
-  "updated_label": "2026-12-07 2:01 PM CT",
-  "count": 143,
+  "updated": "2026-12-07T15:07:45-06:00",
+  "updated_label": "2026-12-07 3:07 PM CT",
+  "count": 144,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [],
@@ -248,6 +248,19 @@
       "slug": "role-ua9n7u",
       "job_page": "https://insurancecareershub.com/j/role-ua9n7u/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/uA9n7uVnCKg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "gQbNTyHwTyA=",
+      "label": "Chicago IL Bilingual Producer",
+      "title": "",
+      "city": "Chicago",
+      "state": "IL",
+      "slug": "role-gqbnty",
+      "job_page": "https://insurancecareershub.com/j/role-gqbnty/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/gQbNTyHwTyA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-07",
       "ig_url": null,
       "open_check": "apply_now"
@@ -981,32 +994,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1028,6 +1015,32 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2093,6 +2106,17 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/uA9n7uVnCKg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "gQbNTyHwTyA=",
+      "slug": "role-gqbnty",
+      "url": "https://insurancecareershub.com/j/role-gqbnty/",
+      "filled": false,
+      "label": "Chicago IL Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/gQbNTyHwTyA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-07"
     },
     {
