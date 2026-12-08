@@ -1,18 +1,13 @@
 {
-  "updated": "2026-12-08T07:43:35-06:00",
-  "updated_label": "2026-12-08 7:43 AM CT",
-  "count": 148,
+  "updated": "2026-12-08T11:45:10-06:00",
+  "updated_label": "2026-12-08 11:45 AM CT",
+  "count": 147,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
-  "skipped": [
-    {
-      "job_id": "_-BebbOGKsM=",
-      "label": "Hinton WV Life Insurance Agent",
-      "reason": "redirect:https://staffmyagency.com/"
-    }
-  ],
+  "skipped": [],
   "excluded_ids": [
     "(daily ICH cleanup summary)",
+    "0BKTueAkrZ4=",
     "0UoPhvI5y8I=",
     "2pOJ7I69UPI=",
     "3K0A5hfkD4M=",
@@ -61,6 +56,7 @@
     "ONZeYGSshpg=",
     "OflVjeN4a4E=",
     "PMfuGooeMpU=",
+    "PZNdHLGPoqo=",
     "QFSks5gHszY=",
     "RWFQ5Pq6C5Q=",
     "RgrrSWJDnRg=",
@@ -80,6 +76,7 @@
     "YNNOm1Vz2Hg=",
     "YfzRb7eiFuI=",
     "ZKJfA4JKKlk=",
+    "_-BebbOGKsM=",
     "_KlOKEd_r-k=",
     "aknnR5lwO0M=",
     "axH2H5Y93Aw=",
@@ -142,16 +139,16 @@
   ],
   "jobs": [
     {
-      "job_id": "Kavua9VIwhA=",
-      "label": "Pembroke Pines FL Sales",
-      "title": "Insurance Sales - State Farm experience preferred",
-      "city": "Pembroke Pines",
-      "state": "FL",
-      "slug": "pembroke-pines-fl-insurance-sales",
-      "job_page": "https://insurancecareershub.com/j/pembroke-pines-fl-insurance-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Kavua9VIwhA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "PNF0XlIG8ls=",
+      "label": "Rosenberg TX Bilingual",
+      "title": "Bilingual Insurance Sales Representative (Spanish)",
+      "city": "Rosenberg",
+      "state": "TX",
+      "slug": "rosenberg-tx-bilingual-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/rosenberg-tx-bilingual-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/PNF0XlIG8ls=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18660250546031276",
       "open_check": "apply_now"
     },
     {
@@ -164,20 +161,20 @@
       "job_page": "https://insurancecareershub.com/j/lakeland-fl-licensed-insurance-customer-service/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/BIWxfHESwtk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18162453589516382",
       "open_check": "apply_now"
     },
     {
-      "job_id": "PNF0XlIG8ls=",
-      "label": "Rosenberg TX Bilingual",
-      "title": "Bilingual Insurance Sales Representative (Spanish)",
-      "city": "Rosenberg",
-      "state": "TX",
-      "slug": "rosenberg-tx-bilingual-insurance-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/rosenberg-tx-bilingual-insurance-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/PNF0XlIG8ls=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "AehBsynEhSk=",
+      "label": "Plantation FL Sales Trainee",
+      "title": "INSURANCE SALES TRAINEE",
+      "city": "Plantation",
+      "state": "FL",
+      "slug": "plantation-fl-insurance-sales-trainee",
+      "job_page": "https://insurancecareershub.com/j/plantation-fl-insurance-sales-trainee/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18098770127155466",
       "open_check": "apply_now"
     },
     {
@@ -190,8 +187,21 @@
       "job_page": "https://insurancecareershub.com/j/st-george-ut-insurance-sales-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/fgWfe-O-uNM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18122133716615082",
       "open_check": "apply_now"
+    },
+    {
+      "job_id": "Kavua9VIwhA=",
+      "label": "Pembroke Pines FL Sales",
+      "title": "Insurance Sales - State Farm experience preferred",
+      "city": "Pembroke Pines",
+      "state": "FL",
+      "slug": "pembroke-pines-fl-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/pembroke-pines-fl-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Kavua9VIwhA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-08",
+      "ig_url": "ig_media_id:18501953113129464",
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "iRp_aU38gEQ=",
@@ -203,7 +213,7 @@
       "job_page": "https://insurancecareershub.com/j/kansas-city-ks-farmers-direct-sales-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/iRp_aU38gEQ=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18475046665139033",
       "open_check": "apply_now"
     },
     {
@@ -228,19 +238,6 @@
       "slug": "role-buge8i",
       "job_page": "https://insurancecareershub.com/j/role-buge8i/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/bu_GE8is56E=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-07",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "AehBsynEhSk=",
-      "label": "Plantation FL Sales Trainee",
-      "title": "INSURANCE SALES TRAINEE",
-      "city": "Plantation",
-      "state": "FL",
-      "slug": "plantation-fl-insurance-sales-trainee",
-      "job_page": "https://insurancecareershub.com/j/plantation-fl-insurance-sales-trainee/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-07",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1078,19 +1075,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1112,6 +1096,19 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1556,19 +1553,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/uebA2RO3mlg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-09",
       "ig_url": "https://www.instagram.com/p/Dfhij98F70H/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "0BKTueAkrZ4=",
-      "label": "Cupertino CA Sales",
-      "title": "Property & Casualty Licensed Insurance Sales",
-      "city": "Cupertino",
-      "state": "CA",
-      "slug": "cupertino-ca",
-      "job_page": "https://insurancecareershub.com/j/cupertino-ca/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/0BKTueAkrZ4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-06",
-      "ig_url": "https://www.instagram.com/p/DfaCanEFz4t/",
       "open_check": "apply_now"
     },
     {
@@ -2068,14 +2052,14 @@
   ],
   "job_pages": [
     {
-      "job_id": "Kavua9VIwhA=",
-      "slug": "pembroke-pines-fl-insurance-sales",
-      "url": "https://insurancecareershub.com/j/pembroke-pines-fl-insurance-sales/",
+      "job_id": "PNF0XlIG8ls=",
+      "slug": "rosenberg-tx-bilingual-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/rosenberg-tx-bilingual-insurance-sales-representative/",
       "filled": false,
-      "label": "Pembroke Pines FL Sales",
-      "title": "Insurance Sales - State Farm experience preferred",
-      "og_image": "https://insurancecareershub.com/assets/jobs/pembroke-pines-fl-insurance-sales.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Kavua9VIwhA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "label": "Rosenberg TX Bilingual",
+      "title": "Bilingual Insurance Sales Representative (Spanish)",
+      "og_image": "https://insurancecareershub.com/assets/jobs/rosenberg-tx-bilingual-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/PNF0XlIG8ls=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-08"
     },
     {
@@ -2090,14 +2074,14 @@
       "date": "2026-12-08"
     },
     {
-      "job_id": "PNF0XlIG8ls=",
-      "slug": "rosenberg-tx-bilingual-insurance-sales-representative",
-      "url": "https://insurancecareershub.com/j/rosenberg-tx-bilingual-insurance-sales-representative/",
+      "job_id": "AehBsynEhSk=",
+      "slug": "plantation-fl-insurance-sales-trainee",
+      "url": "https://insurancecareershub.com/j/plantation-fl-insurance-sales-trainee/",
       "filled": false,
-      "label": "Rosenberg TX Bilingual",
-      "title": "Bilingual Insurance Sales Representative (Spanish)",
-      "og_image": "https://insurancecareershub.com/assets/jobs/rosenberg-tx-bilingual-insurance-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/PNF0XlIG8ls=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "label": "Plantation FL Trainee",
+      "title": "INSURANCE SALES TRAINEE",
+      "og_image": "https://insurancecareershub.com/assets/jobs/plantation-fl-insurance-sales-trainee.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-08"
     },
     {
@@ -2109,6 +2093,17 @@
       "title": "Insurance Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/st-george-ut-insurance-sales-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/fgWfe-O-uNM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-08"
+    },
+    {
+      "job_id": "Kavua9VIwhA=",
+      "slug": "pembroke-pines-fl-insurance-sales",
+      "url": "https://insurancecareershub.com/j/pembroke-pines-fl-insurance-sales/",
+      "filled": false,
+      "label": "Pembroke Pines FL Sales",
+      "title": "Insurance Sales - State Farm experience preferred",
+      "og_image": "https://insurancecareershub.com/assets/jobs/pembroke-pines-fl-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Kavua9VIwhA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-08"
     },
     {
@@ -2142,17 +2137,6 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/bu_GE8is56E=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-07"
-    },
-    {
-      "job_id": "AehBsynEhSk=",
-      "slug": "plantation-fl-insurance-sales-trainee",
-      "url": "https://insurancecareershub.com/j/plantation-fl-insurance-sales-trainee/",
-      "filled": false,
-      "label": "Plantation FL Trainee",
-      "title": "INSURANCE SALES TRAINEE",
-      "og_image": "https://insurancecareershub.com/assets/jobs/plantation-fl-insurance-sales-trainee.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-07"
     },
     {
@@ -3487,17 +3471,6 @@
       "date": "2026-11-09"
     },
     {
-      "job_id": "0BKTueAkrZ4=",
-      "slug": "cupertino-ca",
-      "url": "https://insurancecareershub.com/j/cupertino-ca/",
-      "filled": false,
-      "label": "Cupertino CA Sales",
-      "title": "Property & Casualty Licensed Insurance Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/cupertino-ca.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/0BKTueAkrZ4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-11-06"
-    },
-    {
       "job_id": "uJi0p6bSF2o=",
       "slug": "chicago-il",
       "url": "https://insurancecareershub.com/j/chicago-il/",
@@ -3726,17 +3699,6 @@
       "title": "Insurance Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/ashburn-va-sales.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/L_psLQw8cD8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-11-02"
-    },
-    {
-      "job_id": "_-BebbOGKsM=",
-      "slug": "hinton-wv",
-      "url": "https://insurancecareershub.com/j/hinton-wv/",
-      "filled": true,
-      "label": "Hinton WV Life Insurance Agent",
-      "title": "Life Insurance Agent (Full-Time or Part-Time)",
-      "og_image": "https://insurancecareershub.com/assets/jobs/hinton-wv.jpg",
-      "fb_tracked": "",
       "date": "2026-11-02"
     },
     {
