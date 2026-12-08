@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-07T15:07:45-06:00",
-  "updated_label": "2026-12-07 3:07 PM CT",
-  "count": 144,
+  "updated": "2026-12-08T07:41:37-06:00",
+  "updated_label": "2026-12-08 7:41 AM CT",
+  "count": 143,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
-  "skipped": [],
+  "skipped": [
+    {
+      "job_id": "_-BebbOGKsM=",
+      "label": "Hinton WV Life Insurance Agent",
+      "reason": "redirect:https://staffmyagency.com/"
+    }
+  ],
   "excluded_ids": [
     "(daily ICH cleanup summary)",
     "0UoPhvI5y8I=",
@@ -164,11 +170,11 @@
     {
       "job_id": "AehBsynEhSk=",
       "label": "Plantation FL Sales Trainee",
-      "title": "",
-      "city": "Jessica Alvarez - State Farm Agency in Plantation",
+      "title": "INSURANCE SALES TRAINEE",
+      "city": "Plantation",
       "state": "FL",
-      "slug": "role-aehbsy",
-      "job_page": "https://insurancecareershub.com/j/role-aehbsy/",
+      "slug": "plantation-fl-insurance-sales-trainee",
+      "job_page": "https://insurancecareershub.com/j/plantation-fl-insurance-sales-trainee/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-07",
       "ig_url": null,
@@ -1007,19 +1013,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "nSY_6NEAaBU=",
       "label": "Staten Island NY Account Rep",
       "title": "Account Representative - State Farm Agent Team Member",
@@ -1028,6 +1021,19 @@
       "slug": "staten-island-ny-account-rep",
       "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1774,19 +1780,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "_-BebbOGKsM=",
-      "label": "Hinton WV Life Insurance Agent",
-      "title": "Life Insurance Agent (Full-Time or Part-Time)",
-      "city": "Hinton",
-      "state": "WV",
-      "slug": "hinton-wv",
-      "job_page": "https://insurancecareershub.com/j/hinton-wv/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_-BebbOGKsM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-02",
-      "ig_url": "https://www.instagram.com/p/DfPeon8lynG/",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "3D9XJX8hJRA=",
       "label": "Magnolia TX Sales",
       "title": "Insurance Sales Representative",
@@ -2033,12 +2026,12 @@
     },
     {
       "job_id": "AehBsynEhSk=",
-      "slug": "role-aehbsy",
-      "url": "https://insurancecareershub.com/j/role-aehbsy/",
+      "slug": "plantation-fl-insurance-sales-trainee",
+      "url": "https://insurancecareershub.com/j/plantation-fl-insurance-sales-trainee/",
       "filled": false,
-      "label": "Jessica Alvarez - State Farm Agency in Plantation FL Role",
-      "title": "",
-      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "label": "Plantation FL Trainee",
+      "title": "INSURANCE SALES TRAINEE",
+      "og_image": "https://insurancecareershub.com/assets/jobs/plantation-fl-insurance-sales-trainee.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/AehBsynEhSk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-07"
     },
@@ -3619,11 +3612,11 @@
       "job_id": "_-BebbOGKsM=",
       "slug": "hinton-wv",
       "url": "https://insurancecareershub.com/j/hinton-wv/",
-      "filled": false,
+      "filled": true,
       "label": "Hinton WV Life Insurance Agent",
       "title": "Life Insurance Agent (Full-Time or Part-Time)",
       "og_image": "https://insurancecareershub.com/assets/jobs/hinton-wv.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/_-BebbOGKsM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-02"
     },
     {
