@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T07:38:22-06:00",
-  "updated_label": "2026-12-10 7:38 AM CT",
+  "updated": "2026-12-10T10:46:22-06:00",
+  "updated_label": "2026-12-10 10:46 AM CT",
   "count": 159,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -141,19 +141,6 @@
   ],
   "jobs": [
     {
-      "job_id": "XRCPdnhzu3Q=",
-      "label": "Ft Lauderdale FL Receptionist",
-      "title": "Receptionist",
-      "city": "Ft Lauderdale",
-      "state": "FL",
-      "slug": "ft-lauderdale-fl-receptionist",
-      "job_page": "https://insurancecareershub.com/j/ft-lauderdale-fl-receptionist/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/XRCPdnhzu3Q=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-10",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "Ykjv4ecFTqo=",
       "label": "Beverly Hills FL Life & Health",
       "title": "Life & Health Insurance Customer Onboarding Representative",
@@ -163,20 +150,7 @@
       "job_page": "https://insurancecareershub.com/j/beverly-hills-fl-life-health-onboarding-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Ykjv4ecFTqo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-10",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "9TYgORZHhJ8=",
-      "label": "Phoenix AZ Sales",
-      "title": "Insurance Sales Rep - Paid Licensing and Training - Base + Uncapped Commission",
-      "city": "Phoenix",
-      "state": "AZ",
-      "slug": "phoenix-az-paid-licensing-training-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/phoenix-az-paid-licensing-training-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-10",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18125404213948223",
       "open_check": "apply_now"
     },
     {
@@ -189,20 +163,20 @@
       "job_page": "https://insurancecareershub.com/j/shawnee-ok-insurance-risk-advisor/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/7pBN3yoDk88=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-10",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18128979670927127",
       "open_check": "apply_now"
     },
     {
-      "job_id": "qxZhcgSjyig=",
-      "label": "Dallas TX Sales",
-      "title": "Direct Sales Representative: Base Pay + Uncapped Incentive",
-      "city": "Dallas",
-      "state": "TX",
-      "slug": "dallas-tx-direct-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/dallas-tx-direct-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qxZhcgSjyig=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "XRCPdnhzu3Q=",
+      "label": "Ft Lauderdale FL Receptionist",
+      "title": "Receptionist",
+      "city": "Ft Lauderdale",
+      "state": "FL",
+      "slug": "ft-lauderdale-fl-receptionist",
+      "job_page": "https://insurancecareershub.com/j/ft-lauderdale-fl-receptionist/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/XRCPdnhzu3Q=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-10",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18027899393948392",
       "open_check": "apply_now"
     },
     {
@@ -215,7 +189,33 @@
       "job_page": "https://insurancecareershub.com/j/eaton-rapids-mi-remote-insurance-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/gNritGyfV9s=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-10",
-      "ig_url": null,
+      "ig_url": "ig_media_id:18118472560843820",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qxZhcgSjyig=",
+      "label": "Dallas TX Sales",
+      "title": "Direct Sales Representative: Base Pay + Uncapped Incentive",
+      "city": "Dallas",
+      "state": "TX",
+      "slug": "dallas-tx-direct-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/dallas-tx-direct-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qxZhcgSjyig=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-10",
+      "ig_url": "ig_media_id:18004071371822579",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "9TYgORZHhJ8=",
+      "label": "Phoenix AZ Sales",
+      "title": "Insurance Sales Rep - Paid Licensing and Training - Base + Uncapped Commission",
+      "city": "Phoenix",
+      "state": "AZ",
+      "slug": "phoenix-az-paid-licensing-training-sales-rep",
+      "job_page": "https://insurancecareershub.com/j/phoenix-az-paid-licensing-training-sales-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-10",
+      "ig_url": "ig_media_id:18095561948437620",
       "open_check": "apply_now"
     },
     {
@@ -1220,14 +1220,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1246,19 +1246,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1267,6 +1254,19 @@
       "slug": "sylvania-oh-commercial-sales",
       "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2210,17 +2210,6 @@
   ],
   "job_pages": [
     {
-      "job_id": "XRCPdnhzu3Q=",
-      "slug": "ft-lauderdale-fl-receptionist",
-      "url": "https://insurancecareershub.com/j/ft-lauderdale-fl-receptionist/",
-      "filled": false,
-      "label": "Ft Lauderdale FL Receptionist",
-      "title": "Receptionist",
-      "og_image": "https://insurancecareershub.com/assets/jobs/ft-lauderdale-fl-receptionist.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/XRCPdnhzu3Q=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-10"
-    },
-    {
       "job_id": "Ykjv4ecFTqo=",
       "slug": "beverly-hills-fl-life-health-onboarding-representative",
       "url": "https://insurancecareershub.com/j/beverly-hills-fl-life-health-onboarding-representative/",
@@ -2229,17 +2218,6 @@
       "title": "Life & Health Insurance Customer Onboarding Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/beverly-hills-fl-life-health-onboarding-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Ykjv4ecFTqo=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-10"
-    },
-    {
-      "job_id": "9TYgORZHhJ8=",
-      "slug": "phoenix-az-paid-licensing-training-sales-rep",
-      "url": "https://insurancecareershub.com/j/phoenix-az-paid-licensing-training-sales-rep/",
-      "filled": false,
-      "label": "Phoenix AZ Sales",
-      "title": "Insurance Sales Rep - Paid Licensing and Training - Base + Uncapped Commission",
-      "og_image": "https://insurancecareershub.com/assets/jobs/phoenix-az-paid-licensing-training-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-10"
     },
     {
@@ -2254,14 +2232,14 @@
       "date": "2026-12-10"
     },
     {
-      "job_id": "qxZhcgSjyig=",
-      "slug": "dallas-tx-direct-sales-representative",
-      "url": "https://insurancecareershub.com/j/dallas-tx-direct-sales-representative/",
+      "job_id": "XRCPdnhzu3Q=",
+      "slug": "ft-lauderdale-fl-receptionist",
+      "url": "https://insurancecareershub.com/j/ft-lauderdale-fl-receptionist/",
       "filled": false,
-      "label": "Dallas TX Sales",
-      "title": "Direct Sales Representative: Base Pay + Uncapped Incentive",
-      "og_image": "https://insurancecareershub.com/assets/jobs/dallas-tx-direct-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/qxZhcgSjyig=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "label": "Ft Lauderdale FL Receptionist",
+      "title": "Receptionist",
+      "og_image": "https://insurancecareershub.com/assets/jobs/ft-lauderdale-fl-receptionist.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/XRCPdnhzu3Q=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-10"
     },
     {
@@ -2273,6 +2251,28 @@
       "title": "Remote Insurance Representative - State Farm Team Member",
       "og_image": "https://insurancecareershub.com/assets/jobs/eaton-rapids-mi-remote-insurance-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/gNritGyfV9s=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-10"
+    },
+    {
+      "job_id": "qxZhcgSjyig=",
+      "slug": "dallas-tx-direct-sales-representative",
+      "url": "https://insurancecareershub.com/j/dallas-tx-direct-sales-representative/",
+      "filled": false,
+      "label": "Dallas TX Sales",
+      "title": "Direct Sales Representative: Base Pay + Uncapped Incentive",
+      "og_image": "https://insurancecareershub.com/assets/jobs/dallas-tx-direct-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/qxZhcgSjyig=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-10"
+    },
+    {
+      "job_id": "9TYgORZHhJ8=",
+      "slug": "phoenix-az-paid-licensing-training-sales-rep",
+      "url": "https://insurancecareershub.com/j/phoenix-az-paid-licensing-training-sales-rep/",
+      "filled": false,
+      "label": "Phoenix AZ Sales",
+      "title": "Insurance Sales Rep - Paid Licensing and Training - Base + Uncapped Commission",
+      "og_image": "https://insurancecareershub.com/assets/jobs/phoenix-az-paid-licensing-training-sales-rep.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-10"
     },
     {
