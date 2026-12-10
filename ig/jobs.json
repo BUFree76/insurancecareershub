@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T10:46:22-06:00",
-  "updated_label": "2026-12-10 10:46 AM CT",
+  "updated": "2026-12-10T11:40:34-06:00",
+  "updated_label": "2026-12-10 11:40 AM CT",
   "count": 159,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -229,7 +229,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/IJXHEHn5Oew=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-09",
       "ig_url": "ig_media_id:17901265497411067",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "Oq0h1p52G9M=",
@@ -1233,19 +1233,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1267,6 +1254,19 @@
       "slug": "staten-island-ny-account-rep",
       "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
