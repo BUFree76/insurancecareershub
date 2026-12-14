@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T07:40:41-06:00",
-  "updated_label": "2026-12-14 7:40 AM CT",
+  "updated": "2026-12-14T09:47:49-06:00",
+  "updated_label": "2026-12-14 9:47 AM CT",
   "count": 170,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -118,6 +118,7 @@
     "pAwP_qlJp-M=",
     "pBeTjJVefWg=",
     "pULr2UDsLxE=",
+    "pqm2Jh8qQTs=",
     "q9VZGSwbCAs=",
     "qFwxUb6kQ4o=",
     "qG6JCoHFEeo=",
@@ -148,32 +149,6 @@
   ],
   "jobs": [
     {
-      "job_id": "pE2hv59hNPw=",
-      "label": "Eaton Rapids MI Sales",
-      "title": "Insurance Sales Representative",
-      "city": "Eaton Rapids",
-      "state": "MI",
-      "slug": "eaton-rapids-mi-insurance-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/eaton-rapids-mi-insurance-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pE2hv59hNPw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-14",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "Wy43YSrPJzI=",
-      "label": "Fresno CA Sales",
-      "title": "Property and Casualty Licensed Sales Rep",
-      "city": "Fresno",
-      "state": "CA",
-      "slug": "fresno-ca-pc-licensed-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/fresno-ca-pc-licensed-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Wy43YSrPJzI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-14",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "droISMvcKfI=",
       "label": "Centennial CO Bilingual",
       "title": "Bilingual Insurance Customer Service - Spanish",
@@ -183,20 +158,7 @@
       "job_page": "https://insurancecareershub.com/j/centennial-co-bilingual-customer-service/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/droISMvcKfI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-14",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "nMZPCo7Ur1Y=",
-      "label": "Wichita KS Part Time Outbound",
-      "title": "Part-Time Outbound Marketing Assistant",
-      "city": "Wichita",
-      "state": "KS",
-      "slug": "wichita-ks-outbound-marketing-assistant",
-      "job_page": "https://insurancecareershub.com/j/wichita-ks-outbound-marketing-assistant/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nMZPCo7Ur1Y=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-14",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/Dg7zt7BDP8E/",
       "open_check": "apply_now"
     },
     {
@@ -209,7 +171,7 @@
       "job_page": "https://insurancecareershub.com/j/indianapolis-in-receptionist-front-office/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/oyndxnlk20Q=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-14",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/Dg7xOq-jvm6/",
       "open_check": "apply_now"
     },
     {
@@ -222,7 +184,46 @@
       "job_page": "https://insurancecareershub.com/j/williamsburg-va-life-insurance-specialist/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/zf8kr7sRhjk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-14",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/Dg7tebogC-6/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nMZPCo7Ur1Y=",
+      "label": "Wichita KS Part Time Outbound",
+      "title": "Part-Time Outbound Marketing Assistant",
+      "city": "Wichita",
+      "state": "KS",
+      "slug": "wichita-ks-outbound-marketing-assistant",
+      "job_page": "https://insurancecareershub.com/j/wichita-ks-outbound-marketing-assistant/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nMZPCo7Ur1Y=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-14",
+      "ig_url": "https://www.instagram.com/p/Dg7q8YhnH-i/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "Wy43YSrPJzI=",
+      "label": "Fresno CA Sales",
+      "title": "Property and Casualty Licensed Sales Rep",
+      "city": "Fresno",
+      "state": "CA",
+      "slug": "fresno-ca-pc-licensed-sales-rep",
+      "job_page": "https://insurancecareershub.com/j/fresno-ca-pc-licensed-sales-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Wy43YSrPJzI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-14",
+      "ig_url": "https://www.instagram.com/p/Dg7ocjFD6R3/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "pE2hv59hNPw=",
+      "label": "Eaton Rapids MI Sales",
+      "title": "Insurance Sales Representative",
+      "city": "Eaton Rapids",
+      "state": "MI",
+      "slug": "eaton-rapids-mi-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/eaton-rapids-mi-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pE2hv59hNPw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-14",
+      "ig_url": "https://www.instagram.com/p/Dg7l5mHFz9X/",
       "open_check": "apply_now"
     },
     {
@@ -236,7 +237,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Sib_ABf1nbo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-11",
       "ig_url": "https://www.instagram.com/p/Dg0xFMODPQr/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "RbL3YhD5H0s=",
@@ -249,7 +250,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/RbL3YhD5H0s=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-11",
       "ig_url": "https://www.instagram.com/p/Dg0uk3vjEYF/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "TkhQeCAcXXw=",
@@ -1383,14 +1384,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1409,6 +1410,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -1417,19 +1431,6 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1510,7 +1511,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pRtSEo80joU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-20",
       "ig_url": "likely_posted_verify",
-      "open_check": "apply_now_recheck"
+      "open_check": "apply_now"
     },
     {
       "job_id": "9b74OlTLhFA=",
@@ -2360,28 +2361,6 @@
   ],
   "job_pages": [
     {
-      "job_id": "pE2hv59hNPw=",
-      "slug": "eaton-rapids-mi-insurance-sales-representative",
-      "url": "https://insurancecareershub.com/j/eaton-rapids-mi-insurance-sales-representative/",
-      "filled": false,
-      "label": "Eaton Rapids MI Sales",
-      "title": "Insurance Sales Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/eaton-rapids-mi-insurance-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/pE2hv59hNPw=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-14"
-    },
-    {
-      "job_id": "Wy43YSrPJzI=",
-      "slug": "fresno-ca-pc-licensed-sales-rep",
-      "url": "https://insurancecareershub.com/j/fresno-ca-pc-licensed-sales-rep/",
-      "filled": false,
-      "label": "Fresno CA Sales",
-      "title": "Property and Casualty Licensed Sales Rep",
-      "og_image": "https://insurancecareershub.com/assets/jobs/fresno-ca-pc-licensed-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Wy43YSrPJzI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-14"
-    },
-    {
       "job_id": "droISMvcKfI=",
       "slug": "centennial-co-bilingual-customer-service",
       "url": "https://insurancecareershub.com/j/centennial-co-bilingual-customer-service/",
@@ -2390,17 +2369,6 @@
       "title": "Bilingual Insurance Customer Service - Spanish",
       "og_image": "https://insurancecareershub.com/assets/jobs/centennial-co-bilingual-customer-service.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/droISMvcKfI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-14"
-    },
-    {
-      "job_id": "nMZPCo7Ur1Y=",
-      "slug": "wichita-ks-outbound-marketing-assistant",
-      "url": "https://insurancecareershub.com/j/wichita-ks-outbound-marketing-assistant/",
-      "filled": false,
-      "label": "Wichita KS Part Time Outbound",
-      "title": "Part-Time Outbound Marketing Assistant",
-      "og_image": "https://insurancecareershub.com/assets/jobs/wichita-ks-outbound-marketing-assistant.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/nMZPCo7Ur1Y=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-14"
     },
     {
@@ -2423,6 +2391,39 @@
       "title": "Life Insurance Specialist",
       "og_image": "https://insurancecareershub.com/assets/jobs/williamsburg-va-life-insurance-specialist.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/zf8kr7sRhjk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-14"
+    },
+    {
+      "job_id": "nMZPCo7Ur1Y=",
+      "slug": "wichita-ks-outbound-marketing-assistant",
+      "url": "https://insurancecareershub.com/j/wichita-ks-outbound-marketing-assistant/",
+      "filled": false,
+      "label": "Wichita KS Part Time Outbound",
+      "title": "Part-Time Outbound Marketing Assistant",
+      "og_image": "https://insurancecareershub.com/assets/jobs/wichita-ks-outbound-marketing-assistant.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/nMZPCo7Ur1Y=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-14"
+    },
+    {
+      "job_id": "Wy43YSrPJzI=",
+      "slug": "fresno-ca-pc-licensed-sales-rep",
+      "url": "https://insurancecareershub.com/j/fresno-ca-pc-licensed-sales-rep/",
+      "filled": false,
+      "label": "Fresno CA Sales",
+      "title": "Property and Casualty Licensed Sales Rep",
+      "og_image": "https://insurancecareershub.com/assets/jobs/fresno-ca-pc-licensed-sales-rep.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Wy43YSrPJzI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-14"
+    },
+    {
+      "job_id": "pE2hv59hNPw=",
+      "slug": "eaton-rapids-mi-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/eaton-rapids-mi-insurance-sales-representative/",
+      "filled": false,
+      "label": "Eaton Rapids MI Sales",
+      "title": "Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/eaton-rapids-mi-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/pE2hv59hNPw=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-14"
     },
     {
