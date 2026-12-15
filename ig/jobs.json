@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-15T08:09:16-06:00",
-  "updated_label": "2026-12-15 8:09 AM CT",
-  "count": 182,
+  "updated": "2026-12-15T09:55:50-06:00",
+  "updated_label": "2026-12-15 9:55 AM CT",
+  "count": 185,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-ny-20261215",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "6ATukrFwLHM=",
       "label": "Cumming GA Sales",
@@ -18,6 +23,7 @@
     "2pOJ7I69UPI=",
     "3K0A5hfkD4M=",
     "4c2Jx8_0NMY=",
+    "4ggC1Hfqct8=",
     "4qfvrFk0bio=",
     "4wFO-wmH0f4=",
     "525ZmDYT8n0=",
@@ -41,7 +47,6 @@
     "Fn_nKdjLIz4=",
     "GTB2RtaW6sI=",
     "GVtLvEFwNFo=",
-    "GZ_WVlCj2CU=",
     "HiMFbeHxO1Q=",
     "IE0U0RseznE=",
     "Ih0tzn5P47g=",
@@ -58,6 +63,7 @@
     "MJYzqjhmGxs=",
     "MQW_zIj08HY=",
     "Mq4XLS5UhAU=",
+    "N5xS1HM95wM=",
     "NSzAijVy1Ko=",
     "NpU0MLsXmy8=",
     "ONZeYGSshpg=",
@@ -98,12 +104,12 @@
     "erfkyDOSrDI=",
     "fGMXNrAkOQs=",
     "fRvNKsi4JoU=",
+    "fgofvjw8Djs=",
     "frVujuzGs8o=",
     "gwXez75FGy0=",
     "h1lYxkLZkgI=",
     "h3YYi4LHDgw=",
     "hHl-xBu48IQ=",
-    "hsMMd3gsM4Y=",
     "hzut9EUj3RA=",
     "idfYo3Fqd_s=",
     "jiVc1ZZ9Rm0=",
@@ -117,7 +123,6 @@
     "nByxnibpX04=",
     "o7AmoWgqyJg=",
     "pAwP_qlJp-M=",
-    "pBeTjJVefWg=",
     "pULr2UDsLxE=",
     "pqm2Jh8qQTs=",
     "q9VZGSwbCAs=",
@@ -150,14 +155,14 @@
   ],
   "jobs": [
     {
-      "job_id": "TYdrv9OBuIM=",
-      "label": "Ashburn VA Sales",
-      "title": "Licensed Insurance Sales Representative",
-      "city": "Ashburn",
-      "state": "VA",
-      "slug": "ashburn-va-licensed-insurance-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/ashburn-va-licensed-insurance-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/TYdrv9OBuIM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "t5jAdj29pOY=",
+      "label": "Everett WA Sales",
+      "title": "Entry Level Sales",
+      "city": "Everett",
+      "state": "WA",
+      "slug": "everett-wa-entry-level-sales-state-farm",
+      "job_page": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
       "ig_url": null,
       "open_check": "apply_now"
@@ -172,33 +177,20 @@
       "job_page": "https://insurancecareershub.com/j/portland-or-farmers-insurance-sales-producer/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/xbf3uTjvPmU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/Dg-Vvupl4A9/",
       "open_check": "apply_now"
     },
     {
-      "job_id": "mFyGjnK_le8=",
-      "label": "Aberdeen MD Bilingual",
-      "title": "Bilingual Receptionist / Office Assistant -Spanish",
-      "city": "Aberdeen",
-      "state": "MD",
-      "slug": "aberdeen-md-bilingual-receptionist-office-assistant",
-      "job_page": "https://insurancecareershub.com/j/aberdeen-md-bilingual-receptionist-office-assistant/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/mFyGjnK_le8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "TYdrv9OBuIM=",
+      "label": "Ashburn VA Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "city": "Ashburn",
+      "state": "VA",
+      "slug": "ashburn-va-licensed-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/ashburn-va-licensed-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/TYdrv9OBuIM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "t5jAdj29pOY=",
-      "label": "Everett WA Sales",
-      "title": "Entry Level Sales",
-      "city": "Everett",
-      "state": "WA",
-      "slug": "everett-wa-entry-level-sales-state-farm",
-      "job_page": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-15",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/Dg-SC_Cl54-/",
       "open_check": "apply_now"
     },
     {
@@ -211,7 +203,20 @@
       "job_page": "https://insurancecareershub.com/j/louisville-ky-allstate-sales-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pFRRVHOVx7Y=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/Dg-O5fClzRN/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "mFyGjnK_le8=",
+      "label": "Aberdeen MD Bilingual",
+      "title": "Bilingual Receptionist / Office Assistant -Spanish",
+      "city": "Aberdeen",
+      "state": "MD",
+      "slug": "aberdeen-md-bilingual-receptionist-office-assistant",
+      "job_page": "https://insurancecareershub.com/j/aberdeen-md-bilingual-receptionist-office-assistant/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/mFyGjnK_le8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-15",
+      "ig_url": "https://www.instagram.com/p/Dg-NXerlxjT/",
       "open_check": "apply_now"
     },
     {
@@ -251,7 +256,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/oyndxnlk20Q=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-14",
       "ig_url": "https://www.instagram.com/p/Dg7xOq-jvm6/",
-      "open_check": "apply_now_recheck"
+      "open_check": "apply_now"
     },
     {
       "job_id": "zf8kr7sRhjk=",
@@ -1541,32 +1546,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1580,6 +1559,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1588,6 +1580,19 @@
       "slug": "sylvania-oh-commercial-sales",
       "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1697,6 +1702,32 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "hsMMd3gsM4Y=",
+      "label": "Cincinnati OH Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "city": "Cincinnati",
+      "state": "OH",
+      "slug": "cincinnati-oh-licensed-sales",
+      "job_page": "https://insurancecareershub.com/j/cincinnati-oh-licensed-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/hsMMd3gsM4Y=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-19",
+      "ig_url": "https://www.instagram.com/p/Df94_n_lyqM/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "GZ_WVlCj2CU=",
+      "label": "Cincinnati OH CSR",
+      "title": "Licensed Insurance Customer Service",
+      "city": "Cincinnati",
+      "state": "OH",
+      "slug": "cincinnati-oh-licensed-csr",
+      "job_page": "https://insurancecareershub.com/j/cincinnati-oh-licensed-csr/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/GZ_WVlCj2CU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-19",
+      "ig_url": "https://www.instagram.com/p/Df70VfnjcbS/",
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "8-lMH6QVwa8=",
       "label": "Cincinnati OH Front Office Social",
       "title": "Front Office / Social Media Marketing",
@@ -1757,6 +1788,19 @@
       "slug": "riverside-ca-licensed-sales",
       "job_page": "https://insurancecareershub.com/j/riverside-ca-licensed-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/gly7-zqMbLk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-17",
+      "ig_url": "live (grid-confirmed 10:36 AM CT)",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "pBeTjJVefWg=",
+      "label": "La Palma CA Bilingual",
+      "title": "Licensed Bilingual Account Representative - Spanish",
+      "city": "La Palma",
+      "state": "CA",
+      "slug": "la-palma-ca-bilingual-account-rep",
+      "job_page": "https://insurancecareershub.com/j/la-palma-ca-bilingual-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pBeTjJVefWg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-17",
       "ig_url": "live (grid-confirmed 10:36 AM CT)",
       "open_check": "apply_now"
@@ -2518,14 +2562,14 @@
   ],
   "job_pages": [
     {
-      "job_id": "TYdrv9OBuIM=",
-      "slug": "ashburn-va-licensed-insurance-sales-representative",
-      "url": "https://insurancecareershub.com/j/ashburn-va-licensed-insurance-sales-representative/",
+      "job_id": "t5jAdj29pOY=",
+      "slug": "everett-wa-entry-level-sales-state-farm",
+      "url": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
       "filled": false,
-      "label": "Ashburn VA Sales",
-      "title": "Licensed Insurance Sales Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/ashburn-va-licensed-insurance-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/TYdrv9OBuIM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "label": "Everett WA Sales",
+      "title": "Entry Level Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/everett-wa-entry-level-sales-state-farm.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-15"
     },
     {
@@ -2540,14 +2584,14 @@
       "date": "2026-12-15"
     },
     {
-      "job_id": "t5jAdj29pOY=",
-      "slug": "everett-wa-entry-level-sales-state-farm",
-      "url": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
+      "job_id": "TYdrv9OBuIM=",
+      "slug": "ashburn-va-licensed-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/ashburn-va-licensed-insurance-sales-representative/",
       "filled": false,
-      "label": "Everett WA Sales",
-      "title": "Entry Level Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/everett-wa-entry-level-sales-state-farm.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "label": "Ashburn VA Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/ashburn-va-licensed-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/TYdrv9OBuIM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-15"
     },
     {
@@ -2581,6 +2625,17 @@
       "title": "Licensed Insurance Sales Representative \u2014 Your Path to Owning Your Own Agency",
       "og_image": "https://insurancecareershub.com/assets/jobs/highlands-ranch-co-licensed-insurance-sales-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/lB7HiHGyk2A=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-15"
+    },
+    {
+      "job_id": "roundup-ny-20261215",
+      "slug": "role-roundu",
+      "url": "https://insurancecareershub.com/j/role-roundu/",
+      "filled": true,
+      "label": "Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "",
       "date": "2026-12-15"
     },
     {
