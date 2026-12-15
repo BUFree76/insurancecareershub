@@ -48,9 +48,9 @@ a.alt{color:#0F766E;font-weight:700}
 (function(){try{
   var q=new URLSearchParams(location.search);var a=document.getElementById('apply');if(!a)return;
   var s=q.get('utm_source'),m=q.get('utm_medium'),c=q.get('utm_campaign');
-  if(!s&&!m&&!c)return;
+  if(!location.search||location.search==='?')return;
   var p=new URLSearchParams();
-  p.set('utm_source',(s&&/^ich_[a-z_]+$/.test(s))?s:'ich_linkedin');
+  p.set('utm_source',(s&&/^[A-Za-z0-9_.-]+$/.test(s))?s:'ich_linkedin');
   p.set('utm_medium',(m&&/^[a-z_]+$/.test(m))?m:'link_card');
   p.set('utm_campaign',(c&&/^[A-Za-z0-9_.-]+$/.test(c))?c:"jobpromo");
   a.href=a.getAttribute('data-base')+'?'+p.toString();
