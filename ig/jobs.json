@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T09:59:09-06:00",
-  "updated_label": "2026-12-15 9:59 AM CT",
-  "count": 185,
+  "updated": "2026-12-16T07:46:28-06:00",
+  "updated_label": "2026-12-16 7:46 AM CT",
+  "count": 194,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -9,6 +9,11 @@
       "job_id": "roundup-ny-20261215",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "9b74OlTLhFA=",
+      "label": "Round Rock TX Bilingual",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -163,7 +168,59 @@
       "slug": "everett-wa-entry-level-sales-state-farm",
       "job_page": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "A06TEdM3jKg=",
+      "label": "Katy TX Sales",
+      "title": "Multi-Line Insurance Sales Representative",
+      "city": "Katy",
+      "state": "TX",
+      "slug": "katy-tx-multi-line-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/katy-tx-multi-line-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/A06TEdM3jKg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-16",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SwpGZtmQAxQ=",
+      "label": "Indianapolis IN Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "city": "Indianapolis",
+      "state": "IN",
+      "slug": "indianapolis-in-licensed-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/indianapolis-in-licensed-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SwpGZtmQAxQ=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-16",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "KEaE3Ggzd2U=",
+      "label": "Wichita KS Account Rep",
+      "title": "Account Manager - Financial Services",
+      "city": "Wichita",
+      "state": "KS",
+      "slug": "wichita-ks-account-manager-financial-services",
+      "job_page": "https://insurancecareershub.com/j/wichita-ks-account-manager-financial-services/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/KEaE3Ggzd2U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-16",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "H2_LM7sPEQc=",
+      "label": "Williamsburg VA Sales",
+      "title": "Property & Casualty Insurance Sales",
+      "city": "Williamsburg",
+      "state": "VA",
+      "slug": "williamsburg-va-property-casualty-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/williamsburg-va-property-casualty-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/H2_LM7sPEQc=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-16",
       "ig_url": null,
       "open_check": "apply_now"
     },
@@ -813,6 +870,84 @@
       "slug": "role-y0feml",
       "job_page": "https://insurancecareershub.com/j/role-y0feml/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Y0FEMlUo0sI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "_IxW3v_gwtM=",
+      "label": "Reston VA Sales",
+      "title": "",
+      "city": "Reston",
+      "state": "VA",
+      "slug": "role-ixw3vg",
+      "job_page": "https://insurancecareershub.com/j/role-ixw3vg/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_IxW3v_gwtM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "2Uj1Sn-aOWo=",
+      "label": "Germantown MD Life Agent",
+      "title": "",
+      "city": "Germantown",
+      "state": "MD",
+      "slug": "role-2uj1sn",
+      "job_page": "https://insurancecareershub.com/j/role-2uj1sn/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/2Uj1Sn-aOWo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "ZtADWe7gRl4=",
+      "label": "Silver Spring MD Bilingual CSR",
+      "title": "",
+      "city": "Gaithersburg",
+      "state": "MD",
+      "slug": "role-ztadwe",
+      "job_page": "https://insurancecareershub.com/j/role-ztadwe/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/ZtADWe7gRl4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "__X6KW6WYDc=",
+      "label": "Oxon Hill MD Sales Agent",
+      "title": "",
+      "city": "Oxon Hill",
+      "state": "MD",
+      "slug": "role-x6kw6w",
+      "job_page": "https://insurancecareershub.com/j/role-x6kw6w/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/__X6KW6WYDc=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "UPxVoikwTpA=",
+      "label": "Capitol Heights MD Remote Sales",
+      "title": "",
+      "city": "CAPITOL HEIGHTS",
+      "state": "MD",
+      "slug": "role-upxvoi",
+      "job_page": "https://insurancecareershub.com/j/role-upxvoi/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/UPxVoikwTpA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-07",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "pA1J-AW1FAA=",
+      "label": "Germantown MD Entry Sales",
+      "title": "",
+      "city": "Germantown",
+      "state": "MD",
+      "slug": "role-pa1jaw",
+      "job_page": "https://insurancecareershub.com/j/role-pa1jaw/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pA1J-AW1FAA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-07",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1546,6 +1681,32 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -1567,32 +1728,6 @@
       "slug": "staten-island-ny-account-rep",
       "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1671,19 +1806,6 @@
       "slug": "mentor-oh-licensed-sales",
       "job_page": "https://insurancecareershub.com/j/mentor-oh-licensed-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/pRtSEo80joU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-20",
-      "ig_url": "likely_posted_verify",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "9b74OlTLhFA=",
-      "label": "Round Rock TX Bilingual",
-      "title": "Bilingual Insurance Sales Representative - Spanish",
-      "city": "Round Rock",
-      "state": "TX",
-      "slug": "round-rock-tx-bilingual-sales",
-      "job_page": "https://insurancecareershub.com/j/round-rock-tx-bilingual-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/9b74OlTLhFA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-20",
       "ig_url": "likely_posted_verify",
       "open_check": "apply_now"
@@ -2570,7 +2692,51 @@
       "title": "Entry Level Sales",
       "og_image": "https://insurancecareershub.com/assets/jobs/everett-wa-entry-level-sales-state-farm.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
+    },
+    {
+      "job_id": "A06TEdM3jKg=",
+      "slug": "katy-tx-multi-line-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/katy-tx-multi-line-insurance-sales-representative/",
+      "filled": false,
+      "label": "Katy TX Sales",
+      "title": "Multi-Line Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/katy-tx-multi-line-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/A06TEdM3jKg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-16"
+    },
+    {
+      "job_id": "SwpGZtmQAxQ=",
+      "slug": "indianapolis-in-licensed-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/indianapolis-in-licensed-insurance-sales-representative/",
+      "filled": false,
+      "label": "Indianapolis IN Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/indianapolis-in-licensed-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/SwpGZtmQAxQ=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-16"
+    },
+    {
+      "job_id": "KEaE3Ggzd2U=",
+      "slug": "wichita-ks-account-manager-financial-services",
+      "url": "https://insurancecareershub.com/j/wichita-ks-account-manager-financial-services/",
+      "filled": false,
+      "label": "Wichita KS Account Rep",
+      "title": "Account Manager - Financial Services",
+      "og_image": "https://insurancecareershub.com/assets/jobs/wichita-ks-account-manager-financial-services.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/KEaE3Ggzd2U=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-16"
+    },
+    {
+      "job_id": "H2_LM7sPEQc=",
+      "slug": "williamsburg-va-property-casualty-insurance-sales",
+      "url": "https://insurancecareershub.com/j/williamsburg-va-property-casualty-insurance-sales/",
+      "filled": false,
+      "label": "Williamsburg VA Sales",
+      "title": "Property & Casualty Insurance Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/williamsburg-va-property-casualty-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/H2_LM7sPEQc=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-16"
     },
     {
       "job_id": "xbf3uTjvPmU=",
@@ -3131,6 +3297,72 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Y0FEMlUo0sI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "_IxW3v_gwtM=",
+      "slug": "role-ixw3vg",
+      "url": "https://insurancecareershub.com/j/role-ixw3vg/",
+      "filled": false,
+      "label": "Reston VA Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/_IxW3v_gwtM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "2Uj1Sn-aOWo=",
+      "slug": "role-2uj1sn",
+      "url": "https://insurancecareershub.com/j/role-2uj1sn/",
+      "filled": false,
+      "label": "Germantown MD Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/2Uj1Sn-aOWo=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "ZtADWe7gRl4=",
+      "slug": "role-ztadwe",
+      "url": "https://insurancecareershub.com/j/role-ztadwe/",
+      "filled": false,
+      "label": "Gaithersburg MD Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/ZtADWe7gRl4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "__X6KW6WYDc=",
+      "slug": "role-x6kw6w",
+      "url": "https://insurancecareershub.com/j/role-x6kw6w/",
+      "filled": false,
+      "label": "Oxon Hill MD Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/__X6KW6WYDc=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "UPxVoikwTpA=",
+      "slug": "role-upxvoi",
+      "url": "https://insurancecareershub.com/j/role-upxvoi/",
+      "filled": false,
+      "label": "CAPITOL HEIGHTS MD Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/UPxVoikwTpA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-07"
+    },
+    {
+      "job_id": "pA1J-AW1FAA=",
+      "slug": "role-pa1jaw",
+      "url": "https://insurancecareershub.com/j/role-pa1jaw/",
+      "filled": false,
+      "label": "Germantown MD Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/pA1J-AW1FAA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-07"
     },
     {
@@ -3874,11 +4106,11 @@
       "job_id": "9b74OlTLhFA=",
       "slug": "round-rock-tx-bilingual-sales",
       "url": "https://insurancecareershub.com/j/round-rock-tx-bilingual-sales/",
-      "filled": false,
+      "filled": true,
       "label": "Round Rock TX Bilingual",
       "title": "Bilingual Insurance Sales Representative - Spanish",
       "og_image": "https://insurancecareershub.com/assets/jobs/round-rock-tx-bilingual-sales.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/9b74OlTLhFA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-20"
     },
     {
