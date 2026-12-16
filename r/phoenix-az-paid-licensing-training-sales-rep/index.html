@@ -44,15 +44,19 @@ a.alt{color:#0F766E;font-weight:700}
   <a class="apply" id="apply" href="https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_linkedin&amp;utm_medium=link_card&amp;utm_campaign=jobpromo" data-base="https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=">👉 APPLY HERE</a>
   <p class="hint">Tap APPLY HERE to open the application.</p>
 </div>
+<!-- ich-utm-passthrough v2 2026-12-16 -->
 <script>
 (function(){try{
-  var q=new URLSearchParams(location.search);var a=document.getElementById('apply');if(!a)return;
-  var s=q.get('utm_source'),m=q.get('utm_medium'),c=q.get('utm_campaign');
-  if(!location.search||location.search==='?')return;
-  var p=new URLSearchParams();
-  p.set('utm_source',(s&&/^[A-Za-z0-9_.-]+$/.test(s))?s:'ich_linkedin');
-  p.set('utm_medium',(m&&/^[a-z_]+$/.test(m))?m:'link_card');
-  p.set('utm_campaign',(c&&/^[A-Za-z0-9_.-]+$/.test(c))?c:"jobpromo");
+  var a=document.getElementById('apply');if(!a)return;
+  var s=location.search;if(!s||s==='?')return;
+  var q=new URLSearchParams(s),ok=/^[A-Za-z0-9_.-]+$/;
+  var src=q.get('utm_source'),med=q.get('utm_medium'),cmp=q.get('utm_campaign');
+  src=(src&&ok.test(src))?src:null;med=(med&&ok.test(med))?med:null;cmp=(cmp&&ok.test(cmp))?cmp:null;
+  if(!src&&!med&&!cmp)return;
+  var p=new URLSearchParams(a.href.split('?')[1]||'');
+  if(src)p.set('utm_source',src);
+  if(med)p.set('utm_medium',med);
+  if(cmp)p.set('utm_campaign',cmp);
   a.href=a.getAttribute('data-base')+'?'+p.toString();
 }catch(e){}})();
 </script>

@@ -43,7 +43,21 @@ a.job{display:flex;align-items:center;justify-content:space-between;gap:12px;bac
 <a class="job" href="https://staffmyagency.com/Main/ApplyForJob/pA1J-AW1FAA=/suon7RAzw4M=?utm_source=ich_facebook&amp;utm_medium=roundup&amp;utm_campaign=ich_roundup_washingtondc_20261216" data-base="https://staffmyagency.com/Main/ApplyForJob/pA1J-AW1FAA=/suon7RAzw4M="><span class="lab">Entry Level Sales<small>Germantown, MD · $40,000 - $75,000/year</small></span><span class="go">APPLY</span></a>
   <p class="meta">Pay shown is from each job posting.</p>
 </div>
+<!-- ich-utm-passthrough v2 2026-12-16 -->
 <script>
-(function(){try{var s=new URLSearchParams(location.search).get('utm_source');if(!s||!/^ich_[a-z]+$/.test(s))return;document.querySelectorAll('a.job').forEach(function(a){a.href=a.href.replace(/utm_source=[^&]*/,'utm_source='+s);});}catch(e){}})();
+(function(){try{
+  var s=location.search;if(!s||s==='?')return;
+  var q=new URLSearchParams(s),ok=/^[A-Za-z0-9_.-]+$/;
+  var src=q.get('utm_source'),med=q.get('utm_medium'),cmp=q.get('utm_campaign');
+  src=(src&&ok.test(src))?src:null;med=(med&&ok.test(med))?med:null;cmp=(cmp&&ok.test(cmp))?cmp:null;
+  if(!src&&!med&&!cmp)return;
+  document.querySelectorAll('a.job').forEach(function(a){
+    var u=new URL(a.href,location.href),p=u.searchParams;
+    if(src)p.set('utm_source',src);
+    if(med)p.set('utm_medium',med);
+    if(cmp)p.set('utm_campaign',cmp);
+    a.href=u.origin+u.pathname+(p.toString()?'?'+p.toString():'')+u.hash;
+  });
+}catch(e){}})();
 </script>
 </body></html>
