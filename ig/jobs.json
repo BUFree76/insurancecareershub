@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T07:46:28-06:00",
-  "updated_label": "2026-12-16 7:46 AM CT",
+  "updated": "2026-12-16T09:44:48-06:00",
+  "updated_label": "2026-12-16 9:44 AM CT",
   "count": 194,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
     {
-      "job_id": "roundup-ny-20261215",
+      "job_id": "roundup-dc-20261216",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
-      "job_id": "9b74OlTLhFA=",
-      "label": "Round Rock TX Bilingual",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+      "job_id": "roundup-ny-20261215",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -40,8 +40,10 @@
     "6jS7-BkC1S8=",
     "9NE_6iw6fYc=",
     "9NtEiwXaWy8=",
+    "9b74OlTLhFA=",
     "9jIoqx97VFQ=",
     "9pnIoLVE8NY=",
+    "ANkO4iZY-Y0=",
     "AQgohs-Olwk=",
     "A_5vTFOXGck=",
     "Akhn0iiynhQ=",
@@ -52,6 +54,7 @@
     "Fn_nKdjLIz4=",
     "GTB2RtaW6sI=",
     "GVtLvEFwNFo=",
+    "HCTswD3EdnM=",
     "HiMFbeHxO1Q=",
     "IE0U0RseznE=",
     "Ih0tzn5P47g=",
@@ -96,6 +99,8 @@
     "YfzRb7eiFuI=",
     "YulEL-0CHxM=",
     "ZKJfA4JKKlk=",
+    "ZRWdKQvE734=",
+    "ZsbNUUIlULI=",
     "_-BebbOGKsM=",
     "_KlOKEd_r-k=",
     "aknnR5lwO0M=",
@@ -107,6 +112,7 @@
     "cr4jPKxpxhM=",
     "d_YpNwW5sgQ=",
     "erfkyDOSrDI=",
+    "etHQQ5cQlZE=",
     "fGMXNrAkOQs=",
     "fRvNKsi4JoU=",
     "fgofvjw8Djs=",
@@ -142,6 +148,7 @@
     "sgB4SQ3BUv8=",
     "sqSgN_q1bpQ=",
     "sqiFZ7xHoAM=",
+    "tlp5KV1SP-Q=",
     "uMCjHMoJ44g=",
     "uuy5d7HOvao=",
     "vFKl_IrChHk=",
@@ -160,19 +167,6 @@
   ],
   "jobs": [
     {
-      "job_id": "t5jAdj29pOY=",
-      "label": "Everett WA Sales",
-      "title": "Entry Level Sales",
-      "city": "Everett",
-      "state": "WA",
-      "slug": "everett-wa-entry-level-sales-state-farm",
-      "job_page": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-16",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "A06TEdM3jKg=",
       "label": "Katy TX Sales",
       "title": "Multi-Line Insurance Sales Representative",
@@ -182,7 +176,7 @@
       "job_page": "https://insurancecareershub.com/j/katy-tx-multi-line-insurance-sales-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/A06TEdM3jKg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-16",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/DhA8-4CDARF/",
       "open_check": "apply_now"
     },
     {
@@ -195,20 +189,7 @@
       "job_page": "https://insurancecareershub.com/j/indianapolis-in-licensed-insurance-sales-representative/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SwpGZtmQAxQ=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-16",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "KEaE3Ggzd2U=",
-      "label": "Wichita KS Account Rep",
-      "title": "Account Manager - Financial Services",
-      "city": "Wichita",
-      "state": "KS",
-      "slug": "wichita-ks-account-manager-financial-services",
-      "job_page": "https://insurancecareershub.com/j/wichita-ks-account-manager-financial-services/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/KEaE3Ggzd2U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-16",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/DhA3XNupWNH/",
       "open_check": "apply_now"
     },
     {
@@ -221,7 +202,33 @@
       "job_page": "https://insurancecareershub.com/j/williamsburg-va-property-casualty-insurance-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/H2_LM7sPEQc=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-16",
-      "ig_url": null,
+      "ig_url": "https://www.instagram.com/p/DhA02nakZJa/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "KEaE3Ggzd2U=",
+      "label": "Wichita KS Account Rep",
+      "title": "Account Manager - Financial Services",
+      "city": "Wichita",
+      "state": "KS",
+      "slug": "wichita-ks-account-manager-financial-services",
+      "job_page": "https://insurancecareershub.com/j/wichita-ks-account-manager-financial-services/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/KEaE3Ggzd2U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-16",
+      "ig_url": "https://www.instagram.com/p/DhAyTHjjcWD/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "t5jAdj29pOY=",
+      "label": "Everett WA Sales",
+      "title": "Entry Level Sales",
+      "city": "Everett",
+      "state": "WA",
+      "slug": "everett-wa-entry-level-sales-state-farm",
+      "job_page": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-16",
+      "ig_url": "https://www.instagram.com/p/DhAv05IDWqy/",
       "open_check": "apply_now"
     },
     {
@@ -1681,19 +1688,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1702,6 +1696,19 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2684,17 +2691,6 @@
   ],
   "job_pages": [
     {
-      "job_id": "t5jAdj29pOY=",
-      "slug": "everett-wa-entry-level-sales-state-farm",
-      "url": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
-      "filled": false,
-      "label": "Everett WA Sales",
-      "title": "Entry Level Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/everett-wa-entry-level-sales-state-farm.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-16"
-    },
-    {
       "job_id": "A06TEdM3jKg=",
       "slug": "katy-tx-multi-line-insurance-sales-representative",
       "url": "https://insurancecareershub.com/j/katy-tx-multi-line-insurance-sales-representative/",
@@ -2717,6 +2713,17 @@
       "date": "2026-12-16"
     },
     {
+      "job_id": "H2_LM7sPEQc=",
+      "slug": "williamsburg-va-property-casualty-insurance-sales",
+      "url": "https://insurancecareershub.com/j/williamsburg-va-property-casualty-insurance-sales/",
+      "filled": false,
+      "label": "Williamsburg VA Sales",
+      "title": "Property & Casualty Insurance Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/williamsburg-va-property-casualty-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/H2_LM7sPEQc=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-16"
+    },
+    {
       "job_id": "KEaE3Ggzd2U=",
       "slug": "wichita-ks-account-manager-financial-services",
       "url": "https://insurancecareershub.com/j/wichita-ks-account-manager-financial-services/",
@@ -2728,14 +2735,25 @@
       "date": "2026-12-16"
     },
     {
-      "job_id": "H2_LM7sPEQc=",
-      "slug": "williamsburg-va-property-casualty-insurance-sales",
-      "url": "https://insurancecareershub.com/j/williamsburg-va-property-casualty-insurance-sales/",
+      "job_id": "t5jAdj29pOY=",
+      "slug": "everett-wa-entry-level-sales-state-farm",
+      "url": "https://insurancecareershub.com/j/everett-wa-entry-level-sales-state-farm/",
       "filled": false,
-      "label": "Williamsburg VA Sales",
-      "title": "Property & Casualty Insurance Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/williamsburg-va-property-casualty-insurance-sales.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/H2_LM7sPEQc=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "label": "Everett WA Sales",
+      "title": "Entry Level Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/everett-wa-entry-level-sales-state-farm.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-16"
+    },
+    {
+      "job_id": "roundup-dc-20261216",
+      "slug": "role-roundu",
+      "url": "https://insurancecareershub.com/j/role-roundu/",
+      "filled": true,
+      "label": "Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "",
       "date": "2026-12-16"
     },
     {
@@ -2791,17 +2809,6 @@
       "title": "Licensed Insurance Sales Representative \u2014 Your Path to Owning Your Own Agency",
       "og_image": "https://insurancecareershub.com/assets/jobs/highlands-ranch-co-licensed-insurance-sales-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/lB7HiHGyk2A=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-15"
-    },
-    {
-      "job_id": "roundup-ny-20261215",
-      "slug": "role-roundu",
-      "url": "https://insurancecareershub.com/j/role-roundu/",
-      "filled": true,
-      "label": "Role",
-      "title": "",
-      "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "",
       "date": "2026-12-15"
     },
     {
