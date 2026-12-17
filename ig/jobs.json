@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-17T07:49:21-06:00",
-  "updated_label": "2026-12-17 7:49 AM CT",
+  "updated": "2026-12-17T07:54:19-06:00",
+  "updated_label": "2026-12-17 7:54 AM CT",
   "count": 192,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-miami-20261217",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "roundup-dc-20261216",
       "label": "Role",
@@ -214,7 +219,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/H2_LM7sPEQc=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-16",
       "ig_url": "https://www.instagram.com/p/DhA02nakZJa/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "KEaE3Ggzd2U=",
@@ -253,7 +258,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/xbf3uTjvPmU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
       "ig_url": "https://www.instagram.com/p/Dg-Vvupl4A9/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "TYdrv9OBuIM=",
@@ -266,7 +271,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/TYdrv9OBuIM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
       "ig_url": "https://www.instagram.com/p/Dg-SC_Cl54-/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "pFRRVHOVx7Y=",
@@ -552,7 +557,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/IJXHEHn5Oew=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-09",
       "ig_url": "ig_media_id:17901265497411067",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "Oq0h1p52G9M=",
@@ -1673,27 +1678,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1712,14 +1704,27 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2676,6 +2681,17 @@
   ],
   "job_pages": [
     {
+      "job_id": "roundup-miami-20261217",
+      "slug": "role-roundu",
+      "url": "https://insurancecareershub.com/j/role-roundu/",
+      "filled": true,
+      "label": "Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "",
+      "date": "2026-12-17"
+    },
+    {
       "job_id": "A06TEdM3jKg=",
       "slug": "katy-tx-multi-line-insurance-sales-representative",
       "url": "https://insurancecareershub.com/j/katy-tx-multi-line-insurance-sales-representative/",
@@ -2728,17 +2744,6 @@
       "title": "Entry Level Sales",
       "og_image": "https://insurancecareershub.com/assets/jobs/everett-wa-entry-level-sales-state-farm.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/t5jAdj29pOY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-16"
-    },
-    {
-      "job_id": "roundup-dc-20261216",
-      "slug": "role-roundu",
-      "url": "https://insurancecareershub.com/j/role-roundu/",
-      "filled": true,
-      "label": "Role",
-      "title": "",
-      "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "",
       "date": "2026-12-16"
     },
     {
