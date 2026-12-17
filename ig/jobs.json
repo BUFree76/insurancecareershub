@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T12:04:37-06:00",
-  "updated_label": "2026-12-16 12:04 PM CT",
-  "count": 194,
+  "updated": "2026-12-17T07:49:21-06:00",
+  "updated_label": "2026-12-17 7:49 AM CT",
+  "count": 192,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -14,6 +14,16 @@
       "job_id": "roundup-ny-20261215",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "uA9n7uVnCKg=",
+      "label": "Garden City NY Bilingual",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "-y-b6o2l0XY=",
+      "label": "Garden City NY Financial",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -57,6 +67,7 @@
     "HCTswD3EdnM=",
     "HiMFbeHxO1Q=",
     "IE0U0RseznE=",
+    "IIw2dDmcZDc=",
     "Ih0tzn5P47g=",
     "InyEX24IoYw=",
     "IzP3AZ350MI=",
@@ -778,19 +789,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "uA9n7uVnCKg=",
-      "label": "Garden City NY Bilingual",
-      "title": "",
-      "city": "Garden City",
-      "state": "NY",
-      "slug": "role-ua9n7u",
-      "job_page": "https://insurancecareershub.com/j/role-ua9n7u/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/uA9n7uVnCKg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-07",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "gQbNTyHwTyA=",
       "label": "Chicago IL Bilingual Producer",
       "title": "",
@@ -838,19 +836,6 @@
       "slug": "role-r4mu47",
       "job_page": "https://insurancecareershub.com/j/role-r4mu47/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/r4mu4783LMY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-07",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "-y-b6o2l0XY=",
-      "label": "Garden City NY Financial",
-      "title": "",
-      "city": "GARDEN CITY",
-      "state": "NY",
-      "slug": "role-yb6o2l",
-      "job_page": "https://insurancecareershub.com/j/role-yb6o2l/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/-y-b6o2l0XY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-07",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1688,19 +1673,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1709,6 +1681,19 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1727,14 +1712,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -3222,11 +3207,11 @@
       "job_id": "uA9n7uVnCKg=",
       "slug": "role-ua9n7u",
       "url": "https://insurancecareershub.com/j/role-ua9n7u/",
-      "filled": false,
-      "label": "Garden City NY Role",
+      "filled": true,
+      "label": "Garden City NY Bilingual",
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/uA9n7uVnCKg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-12-07"
     },
     {
@@ -3277,11 +3262,11 @@
       "job_id": "-y-b6o2l0XY=",
       "slug": "role-yb6o2l",
       "url": "https://insurancecareershub.com/j/role-yb6o2l/",
-      "filled": false,
-      "label": "GARDEN CITY NY Role",
+      "filled": true,
+      "label": "Garden City NY Financial",
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/-y-b6o2l0XY=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-12-07"
     },
     {
