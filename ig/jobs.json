@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-18T07:55:40-06:00",
-  "updated_label": "2026-12-18 7:55 AM CT",
-  "count": 197,
+  "updated": "2026-12-18T11:39:25-06:00",
+  "updated_label": "2026-12-18 11:39 AM CT",
+  "count": 201,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-atlanta-20261218",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-dfw-20261218",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-phoenix-20261218",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "roundup-miami-20261217",
       "label": "Role",
@@ -152,6 +167,7 @@
     "kCFUuWh8EqU=",
     "kv4tp_9q_EY=",
     "loYNRJtHsaE=",
+    "lwQk5IrZF8c=",
     "mGtVkwOATTQ=",
     "mMo0fayvEz8=",
     "n2ER7ghkii0=",
@@ -190,6 +206,58 @@
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "6BZAb10GbZ0=",
+      "label": "Moore OK Trainee",
+      "title": "INSURANCE AGENT TRAINEE",
+      "city": "Moore",
+      "state": "OK",
+      "slug": "moore-ok-insurance-agent-trainee",
+      "job_page": "https://insurancecareershub.com/j/moore-ok-insurance-agent-trainee/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/6BZAb10GbZ0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-18",
+      "ig_url": "https://www.instagram.com/p/DhGTgHNjpPO/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "YCU8Rdl7Nog=",
+      "label": "Oklahoma City OK Sales",
+      "title": "Licensed Property & Casualty Insurance Sales",
+      "city": "Oklahoma City",
+      "state": "OK",
+      "slug": "oklahoma-city-ok-licensed-property-casualty-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/oklahoma-city-ok-licensed-property-casualty-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/YCU8Rdl7Nog=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-18",
+      "ig_url": "https://www.instagram.com/p/DhGRAQvjeHp/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "_TfR0xZD4Yk=",
+      "label": "Katy TX Sales",
+      "title": "Licensed Property & Casualty Insurance Sales",
+      "city": "Katy",
+      "state": "TX",
+      "slug": "katy-tx-licensed-property-casualty-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/katy-tx-licensed-property-casualty-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_TfR0xZD4Yk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-18",
+      "ig_url": "https://www.instagram.com/p/DhGOh8zjgl9/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "dMuUy459ers=",
+      "label": "Texarkana TX Bilingual",
+      "title": "Bilingual Customer Service Rep - Spanish",
+      "city": "Texarkana",
+      "state": "TX",
+      "slug": "texarkana-tx-bilingual-customer-service-rep-spanish",
+      "job_page": "https://insurancecareershub.com/j/texarkana-tx-bilingual-customer-service-rep-spanish/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/dMuUy459ers=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-18",
+      "ig_url": "https://www.instagram.com/p/DhGMCrXHnka/",
+      "open_check": "apply_now"
+    },
     {
       "job_id": "kHZAkzX8dd0=",
       "label": "Tucson AZ Licensed Insurance Customer",
@@ -500,7 +568,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/TkhQeCAcXXw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-11",
       "ig_url": "https://www.instagram.com/p/Dg0sBNcjHjI/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "UtM8MEuDccc=",
@@ -1751,6 +1819,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1772,19 +1853,6 @@
       "slug": "staten-island-ny-account-rep",
       "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2754,6 +2822,61 @@
   ],
   "job_pages": [
     {
+      "job_id": "6BZAb10GbZ0=",
+      "slug": "moore-ok-insurance-agent-trainee",
+      "url": "https://insurancecareershub.com/j/moore-ok-insurance-agent-trainee/",
+      "filled": false,
+      "label": "Moore OK Trainee",
+      "title": "INSURANCE AGENT TRAINEE",
+      "og_image": "https://insurancecareershub.com/assets/jobs/moore-ok-insurance-agent-trainee.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/6BZAb10GbZ0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-18"
+    },
+    {
+      "job_id": "YCU8Rdl7Nog=",
+      "slug": "oklahoma-city-ok-licensed-property-casualty-insurance-sales",
+      "url": "https://insurancecareershub.com/j/oklahoma-city-ok-licensed-property-casualty-insurance-sales/",
+      "filled": false,
+      "label": "Oklahoma City OK Sales",
+      "title": "Licensed Property & Casualty Insurance Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/oklahoma-city-ok-licensed-property-casualty-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/YCU8Rdl7Nog=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-18"
+    },
+    {
+      "job_id": "_TfR0xZD4Yk=",
+      "slug": "katy-tx-licensed-property-casualty-insurance-sales",
+      "url": "https://insurancecareershub.com/j/katy-tx-licensed-property-casualty-insurance-sales/",
+      "filled": false,
+      "label": "Katy TX Sales",
+      "title": "Licensed Property & Casualty Insurance Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/katy-tx-licensed-property-casualty-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/_TfR0xZD4Yk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-18"
+    },
+    {
+      "job_id": "dMuUy459ers=",
+      "slug": "texarkana-tx-bilingual-customer-service-rep-spanish",
+      "url": "https://insurancecareershub.com/j/texarkana-tx-bilingual-customer-service-rep-spanish/",
+      "filled": false,
+      "label": "Texarkana TX Bilingual",
+      "title": "Bilingual Customer Service Rep - Spanish",
+      "og_image": "https://insurancecareershub.com/assets/jobs/texarkana-tx-bilingual-customer-service-rep-spanish.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/dMuUy459ers=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-18"
+    },
+    {
+      "job_id": "roundup-atlanta-20261218",
+      "slug": "role-roundu",
+      "url": "https://insurancecareershub.com/j/role-roundu/",
+      "filled": true,
+      "label": "Role",
+      "title": "",
+      "og_image": "https://insurancecareershub.com/assets/og.jpg",
+      "fb_tracked": "",
+      "date": "2026-12-18"
+    },
+    {
       "job_id": "kHZAkzX8dd0=",
       "slug": "tucson-az-licensed-insurance-customer-care",
       "url": "https://insurancecareershub.com/j/tucson-az-licensed-insurance-customer-care/",
@@ -2806,17 +2929,6 @@
       "title": "Bilingual Telemarketer - Spanish",
       "og_image": "https://insurancecareershub.com/assets/jobs/louisville-ky-bilingual-telemarketer-spanish.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/anpg3DOoAW8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-17"
-    },
-    {
-      "job_id": "roundup-miami-20261217",
-      "slug": "role-roundu",
-      "url": "https://insurancecareershub.com/j/role-roundu/",
-      "filled": true,
-      "label": "Role",
-      "title": "",
-      "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "",
       "date": "2026-12-17"
     },
     {
