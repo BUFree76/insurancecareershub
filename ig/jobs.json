@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T07:58:45-06:00",
-  "updated_label": "2026-12-21 7:58 AM CT",
+  "updated": "2026-12-21T08:00:51-06:00",
+  "updated_label": "2026-12-21 8:00 AM CT",
   "count": 199,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -422,7 +422,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/TYdrv9OBuIM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-15",
       "ig_url": "https://www.instagram.com/p/Dg-SC_Cl54-/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "pFRRVHOVx7Y=",
@@ -2805,6 +2805,39 @@
     }
   ],
   "job_pages": [
+    {
+      "job_id": "ZYbUmUHJBl0=",
+      "slug": "hampstead-md-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/hampstead-md-insurance-sales-representative/",
+      "filled": false,
+      "label": "Hampstead MD Sales",
+      "title": "Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/hampstead-md-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/ZYbUmUHJBl0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-21"
+    },
+    {
+      "job_id": "3eqtrT_wSss=",
+      "slug": "columbus-ga-sales-representative",
+      "url": "https://insurancecareershub.com/j/columbus-ga-sales-representative/",
+      "filled": false,
+      "label": "Columbus GA Sales",
+      "title": "Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/columbus-ga-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/3eqtrT_wSss=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-21"
+    },
+    {
+      "job_id": "Ovp8-yeaFX4=",
+      "slug": "victorville-ca-licensed-insurance-agent",
+      "url": "https://insurancecareershub.com/j/victorville-ca-licensed-insurance-agent/",
+      "filled": false,
+      "label": "Victorville CA Licensed Insurance Agent",
+      "title": "Licensed Insurance Agent",
+      "og_image": "https://insurancecareershub.com/assets/jobs/victorville-ca-licensed-insurance-agent.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Ovp8-yeaFX4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-21"
+    },
     {
       "job_id": "roundup-houston-20261221",
       "slug": "role-roundu",
