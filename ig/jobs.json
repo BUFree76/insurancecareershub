@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T09:42:13-06:00",
-  "updated_label": "2026-12-22 9:42 AM CT",
+  "updated": "2026-12-22T09:43:24-06:00",
+  "updated_label": "2026-12-22 9:43 AM CT",
   "count": 202,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -2873,6 +2873,17 @@
     }
   ],
   "job_pages": [
+    {
+      "job_id": "l9RZbQFywsA=",
+      "slug": "burlington-nc-insurance-sales-customer-service-representative",
+      "url": "https://insurancecareershub.com/j/burlington-nc-insurance-sales-customer-service-representative/",
+      "filled": false,
+      "label": "Burlington NC Sales & Service",
+      "title": "Insurance Sales & Customer Service Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/burlington-nc-insurance-sales-customer-service-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/l9RZbQFywsA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-22"
+    },
     {
       "job_id": "roundup-albuquerque-20261222",
       "slug": "role-roundu",
