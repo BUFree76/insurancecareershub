@@ -77,4 +77,32 @@
 <h2>Getting an insurance job in Los Angeles</h2>
 <p>Agency jobs usually pay a base wage plus monthly bonuses once you're licensed. If a posting says "will train" or "paid licensing", you can apply without a license and earn it in your first few weeks.</p>
 <p><small>Updated 2026-12-22. Jobs are posted by independent insurance agencies through Staff My Agency.</small></p>
+<script>
+/* ICH city-page utm passthrough (live 2026-12-22).
+   If the page URL carries utm_source / utm_medium / utm_campaign / utm_content, copy them onto every apply button
+   (a.btn -> staffmyagency.com/Main/ApplyForJob/<id>/suon7RAzw4M=). Otherwise the buttons keep the
+   built-in default utm_source=ich_citypage&utm_medium=organic.
+   - Each tag is passed through on its own: an incoming utm_source replaces utm_source, etc.
+   - utm_campaign and utm_content are added only if the incoming URL has them.
+   - Values must match ^[A-Za-z0-9._-]{1,100}$ ; anything else is ignored (no script/markup injection).
+   - The board code and job id in the path are never changed; other query params are kept. */
+(function () {
+  try {
+    var incoming = new URLSearchParams(location.search);
+    var OK = /^[A-Za-z0-9._-]{1,100}$/;
+    var tags = {};
+    ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach(function (k) {
+      var v = incoming.get(k);
+      if (v && OK.test(v)) tags[k] = v;
+    });
+    if (!Object.keys(tags).length) return;
+    document.querySelectorAll('a.btn[href*="/Main/ApplyForJob/"]').forEach(function (a) {
+      var u = new URL(a.getAttribute("href"), location.href);
+      if (u.hostname !== "staffmyagency.com") return;
+      Object.keys(tags).forEach(function (k) { u.searchParams.set(k, tags[k]); });
+      a.setAttribute("href", u.toString());
+    });
+  } catch (e) { /* leave default links untouched */ }
+})();
+</script>
 </body></html>
