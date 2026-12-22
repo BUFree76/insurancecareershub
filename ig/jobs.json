@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T09:43:24-06:00",
-  "updated_label": "2026-12-22 9:43 AM CT",
-  "count": 202,
+  "updated": "2026-12-22T10:32:35-06:00",
+  "updated_label": "2026-12-22 10:32 AM CT",
+  "count": 201,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -12,6 +12,16 @@
     },
     {
       "job_id": "roundup-riverside-20261222",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-austin-20261222",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-coloradosprings-20261222",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
     },
@@ -103,6 +113,7 @@
     "525ZmDYT8n0=",
     "5EBakd5OQCw=",
     "5IgMg0sqJqk=",
+    "5ODuA7CzX9k=",
     "5hCKQgQbuQ8=",
     "6APsVvBrovw=",
     "6g31p0cnvmI=",
@@ -581,7 +592,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nMZPCo7Ur1Y=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-14",
       "ig_url": "https://www.instagram.com/p/Dg7q8YhnH-i/",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "Wy43YSrPJzI=",
@@ -1559,19 +1570,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "5ODuA7CzX9k=",
-      "label": "Maple Grove MN Sales",
-      "title": "Sales Representative",
-      "city": "Maple Grove",
-      "state": "MN",
-      "slug": "maple-grove-mn-farmers-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/maple-grove-mn-farmers-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/5ODuA7CzX9k=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-30",
-      "ig_url": "pending-permalink",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "Tdm0B4SiZtA=",
       "label": "Peoria AZ Sales",
       "title": "Insurance Sales Representative",
@@ -1884,14 +1882,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1910,14 +1908,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2873,17 +2871,6 @@
     }
   ],
   "job_pages": [
-    {
-      "job_id": "l9RZbQFywsA=",
-      "slug": "burlington-nc-insurance-sales-customer-service-representative",
-      "url": "https://insurancecareershub.com/j/burlington-nc-insurance-sales-customer-service-representative/",
-      "filled": false,
-      "label": "Burlington NC Sales & Service",
-      "title": "Insurance Sales & Customer Service Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/burlington-nc-insurance-sales-customer-service-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/l9RZbQFywsA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-22"
-    },
     {
       "job_id": "roundup-albuquerque-20261222",
       "slug": "role-roundu",
@@ -4032,11 +4019,11 @@
       "job_id": "5ODuA7CzX9k=",
       "slug": "maple-grove-mn-farmers-sales-rep",
       "url": "https://insurancecareershub.com/j/maple-grove-mn-farmers-sales-rep/",
-      "filled": false,
+      "filled": true,
       "label": "Maple Grove MN Sales",
       "title": "Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/maple-grove-mn-farmers-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/5ODuA7CzX9k=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-30"
     },
     {
