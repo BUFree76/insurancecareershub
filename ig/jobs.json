@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T10:32:35-06:00",
-  "updated_label": "2026-12-22 10:32 AM CT",
-  "count": 201,
+  "updated": "2026-12-22T11:40:06-06:00",
+  "updated_label": "2026-12-22 11:40 AM CT",
+  "count": 204,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -256,6 +256,45 @@
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "vz5z_zpDlqs=",
+      "label": "Hilliard OH Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "city": "Hilliard",
+      "state": "OH",
+      "slug": "hilliard-oh-licensed-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/hilliard-oh-licensed-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/vz5z_zpDlqs=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-22",
+      "ig_url": "https://www.instagram.com/p/DhQhtF5jcXP/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "tDHmUe-cTTo=",
+      "label": "Columbus GA Remote Licensed Insurance",
+      "title": "Remote Licensed Insurance Professional",
+      "city": "Columbus",
+      "state": "GA",
+      "slug": "columbus-ga-remote-licensed-insurance-professional",
+      "job_page": "https://insurancecareershub.com/j/columbus-ga-remote-licensed-insurance-professional/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/tDHmUe-cTTo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-22",
+      "ig_url": "https://www.instagram.com/p/DhQkJqgDboz/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "l9RZbQFywsA=",
+      "label": "Burlington NC Sales & Service",
+      "title": "Insurance Sales & Customer Service Representative",
+      "city": "Burlington",
+      "state": "NC",
+      "slug": "burlington-nc-insurance-sales-customer-service-representative",
+      "job_page": "https://insurancecareershub.com/j/burlington-nc-insurance-sales-customer-service-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/l9RZbQFywsA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-22",
+      "ig_url": "https://www.instagram.com/p/DhQmos2D6zd/",
+      "open_check": "apply_now"
+    },
     {
       "job_id": "ZYbUmUHJBl0=",
       "label": "Hampstead MD Sales",
@@ -592,7 +631,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nMZPCo7Ur1Y=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-14",
       "ig_url": "https://www.instagram.com/p/Dg7q8YhnH-i/",
-      "open_check": "apply_now_recheck"
+      "open_check": "apply_now"
     },
     {
       "job_id": "Wy43YSrPJzI=",
@@ -1869,19 +1908,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "nSY_6NEAaBU=",
       "label": "Staten Island NY Account Rep",
       "title": "Account Representative - State Farm Agent Team Member",
@@ -1895,19 +1921,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1916,6 +1929,32 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2880,6 +2919,39 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "",
+      "date": "2026-12-22"
+    },
+    {
+      "job_id": "vz5z_zpDlqs=",
+      "slug": "hilliard-oh-licensed-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/hilliard-oh-licensed-insurance-sales-representative/",
+      "filled": false,
+      "label": "Hilliard OH Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/hilliard-oh-licensed-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/vz5z_zpDlqs=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-22"
+    },
+    {
+      "job_id": "tDHmUe-cTTo=",
+      "slug": "columbus-ga-remote-licensed-insurance-professional",
+      "url": "https://insurancecareershub.com/j/columbus-ga-remote-licensed-insurance-professional/",
+      "filled": false,
+      "label": "Columbus GA Remote Licensed Insurance",
+      "title": "Remote Licensed Insurance Professional",
+      "og_image": "https://insurancecareershub.com/assets/jobs/columbus-ga-remote-licensed-insurance-professional.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/tDHmUe-cTTo=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-22"
+    },
+    {
+      "job_id": "l9RZbQFywsA=",
+      "slug": "burlington-nc-insurance-sales-customer-service-representative",
+      "url": "https://insurancecareershub.com/j/burlington-nc-insurance-sales-customer-service-representative/",
+      "filled": false,
+      "label": "Burlington NC Sales & Service",
+      "title": "Insurance Sales & Customer Service Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/burlington-nc-insurance-sales-customer-service-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/l9RZbQFywsA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-22"
     },
     {
