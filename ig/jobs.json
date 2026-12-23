@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T07:52:31-06:00",
-  "updated_label": "2026-12-23 7:52 AM CT",
-  "count": 197,
+  "updated": "2026-12-23T07:54:51-06:00",
+  "updated_label": "2026-12-23 7:54 AM CT",
+  "count": 196,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -99,6 +99,11 @@
       "job_id": "-y-b6o2l0XY=",
       "label": "Garden City NY Financial",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "uebA2RO3mlg=",
+      "label": "Franklin Square NY Sales",
+      "reason": "redirect:https://staffmyagency.com/"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -1876,6 +1881,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1897,19 +1915,6 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2341,19 +2346,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/ncgef2W-C20=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-09",
       "ig_url": "https://www.instagram.com/p/DfhwNGhl50F/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "uebA2RO3mlg=",
-      "label": "Franklin Square NY Sales",
-      "title": "Insurance Sales Representative - State Farm Team Member",
-      "city": "Franklin Square",
-      "state": "NY",
-      "slug": "franklin-square-ny",
-      "job_page": "https://insurancecareershub.com/j/franklin-square-ny/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/uebA2RO3mlg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-09",
-      "ig_url": "https://www.instagram.com/p/Dfhij98F70H/",
       "open_check": "apply_now"
     },
     {
@@ -2839,6 +2831,28 @@
     }
   ],
   "job_pages": [
+    {
+      "job_id": "gab8-EUgO-U=",
+      "slug": "chicago-il-bilingual-insurance-sales-spanish",
+      "url": "https://insurancecareershub.com/j/chicago-il-bilingual-insurance-sales-spanish/",
+      "filled": false,
+      "label": "Chicago IL Bilingual",
+      "title": "Bilingual Insurance Sales - Spanish",
+      "og_image": "https://insurancecareershub.com/assets/jobs/chicago-il-bilingual-insurance-sales-spanish.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/gab8-EUgO-U=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-23"
+    },
+    {
+      "job_id": "LlWKxi83g5M=",
+      "slug": "gulfport-ms-customer-service",
+      "url": "https://insurancecareershub.com/j/gulfport-ms-customer-service/",
+      "filled": false,
+      "label": "Gulfport MS CSR",
+      "title": "Customer Service",
+      "og_image": "https://insurancecareershub.com/assets/jobs/gulfport-ms-customer-service.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/LlWKxi83g5M=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-23"
+    },
     {
       "job_id": "roundup-kansascity-20261223",
       "slug": "role-roundu",
@@ -4911,11 +4925,11 @@
       "job_id": "uebA2RO3mlg=",
       "slug": "franklin-square-ny",
       "url": "https://insurancecareershub.com/j/franklin-square-ny/",
-      "filled": false,
+      "filled": true,
       "label": "Franklin Square NY Sales",
       "title": "Insurance Sales Representative - State Farm Team Member",
       "og_image": "https://insurancecareershub.com/assets/jobs/franklin-square-ny.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/uebA2RO3mlg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-09"
     },
     {
