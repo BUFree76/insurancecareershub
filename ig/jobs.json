@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T11:10:47-06:00",
-  "updated_label": "2026-12-23 11:10 AM CT",
-  "count": 198,
+  "updated": "2026-12-23T11:56:43-06:00",
+  "updated_label": "2026-12-23 11:56 AM CT",
+  "count": 199,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -22,6 +22,11 @@
     },
     {
       "job_id": "roundup-denver-20261223",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-naples-20261223",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
     },
@@ -305,6 +310,19 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/LlWKxi83g5M=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-23",
       "ig_url": "https://www.instagram.com/p/DhS2hzdjeow/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "gab8-EUgO-U=",
+      "label": "Chicago IL Bilingual",
+      "title": "Bilingual Insurance Sales - Spanish",
+      "city": "Chicago",
+      "state": "IL",
+      "slug": "chicago-il-bilingual-insurance-sales-spanish",
+      "job_page": "https://insurancecareershub.com/j/chicago-il-bilingual-insurance-sales-spanish/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/gab8-EUgO-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-23",
+      "ig_url": "https://www.instagram.com/p/DhTNjoCjfsv/",
       "open_check": "apply_now"
     },
     {
@@ -1907,19 +1925,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -1928,6 +1933,19 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2871,17 +2889,6 @@
   ],
   "job_pages": [
     {
-      "job_id": "gab8-EUgO-U=",
-      "slug": "chicago-il-bilingual-insurance-sales-spanish",
-      "url": "https://insurancecareershub.com/j/chicago-il-bilingual-insurance-sales-spanish/",
-      "filled": false,
-      "label": "Chicago IL Bilingual",
-      "title": "Bilingual Insurance Sales - Spanish",
-      "og_image": "https://insurancecareershub.com/assets/jobs/chicago-il-bilingual-insurance-sales-spanish.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/gab8-EUgO-U=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-23"
-    },
-    {
       "job_id": "roundup-kansascity-20261223",
       "slug": "role-roundu",
       "url": "https://insurancecareershub.com/j/role-roundu/",
@@ -2901,6 +2908,17 @@
       "title": "Customer Service",
       "og_image": "https://insurancecareershub.com/assets/jobs/gulfport-ms-customer-service.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/LlWKxi83g5M=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-23"
+    },
+    {
+      "job_id": "gab8-EUgO-U=",
+      "slug": "chicago-il-bilingual-insurance-sales-spanish",
+      "url": "https://insurancecareershub.com/j/chicago-il-bilingual-insurance-sales-spanish/",
+      "filled": false,
+      "label": "Chicago IL Bilingual",
+      "title": "Bilingual Insurance Sales - Spanish",
+      "og_image": "https://insurancecareershub.com/assets/jobs/chicago-il-bilingual-insurance-sales-spanish.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/gab8-EUgO-U=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-23"
     },
     {
