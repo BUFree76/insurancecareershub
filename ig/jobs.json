@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T11:40:06-06:00",
-  "updated_label": "2026-12-22 11:40 AM CT",
-  "count": 204,
+  "updated": "2026-12-23T07:45:37-06:00",
+  "updated_label": "2026-12-23 7:45 AM CT",
+  "count": 197,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -46,6 +46,16 @@
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
+      "job_id": "6BZAb10GbZ0=",
+      "label": "Moore OK Trainee",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "YCU8Rdl7Nog=",
+      "label": "Oklahoma City OK Sales",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
       "job_id": "roundup-atlanta-20261218",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
@@ -81,6 +91,11 @@
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
+      "job_id": "_Z92VNKuj1o=",
+      "label": "Tempe AZ CSR",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
       "job_id": "uA9n7uVnCKg=",
       "label": "Garden City NY Bilingual",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
@@ -88,6 +103,26 @@
     {
       "job_id": "-y-b6o2l0XY=",
       "label": "Garden City NY Financial",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "08LPW68JhNg=",
+      "label": "Park Ridge IL Bilingual",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "sZFboBRTXqo=",
+      "label": "Park Ridge IL Sales",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "kSskQAvtZaE=",
+      "label": "Tempe AZ Bilingual",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "9nirFbirIE4=",
+      "label": "Tempe AZ Bilingual",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
@@ -332,32 +367,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Ovp8-yeaFX4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-21",
       "ig_url": "https://www.instagram.com/p/DhN9s0qG_BN/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "6BZAb10GbZ0=",
-      "label": "Moore OK Trainee",
-      "title": "INSURANCE AGENT TRAINEE",
-      "city": "Moore",
-      "state": "OK",
-      "slug": "moore-ok-insurance-agent-trainee",
-      "job_page": "https://insurancecareershub.com/j/moore-ok-insurance-agent-trainee/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/6BZAb10GbZ0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-18",
-      "ig_url": "https://www.instagram.com/p/DhGTgHNjpPO/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "YCU8Rdl7Nog=",
-      "label": "Oklahoma City OK Sales",
-      "title": "Licensed Property & Casualty Insurance Sales",
-      "city": "Oklahoma City",
-      "state": "OK",
-      "slug": "oklahoma-city-ok-licensed-property-casualty-insurance-sales",
-      "job_page": "https://insurancecareershub.com/j/oklahoma-city-ok-licensed-property-casualty-insurance-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/YCU8Rdl7Nog=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-18",
-      "ig_url": "https://www.instagram.com/p/DhGRAQvjeHp/",
       "open_check": "apply_now"
     },
     {
@@ -969,19 +978,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/iRp_aU38gEQ=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
       "ig_url": "ig_media_id:18475046665139033",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "_Z92VNKuj1o=",
-      "label": "Tempe AZ CSR",
-      "title": "",
-      "city": "Tempe",
-      "state": "AZ",
-      "slug": "role-z92vnk",
-      "job_page": "https://insurancecareershub.com/j/role-z92vnk/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_Z92VNKuj1o=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-07",
-      "ig_url": null,
       "open_check": "apply_now"
     },
     {
@@ -1765,32 +1761,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "08LPW68JhNg=",
-      "label": "Park Ridge IL Bilingual",
-      "title": "Bilingual Front Office - Spanish",
-      "city": "Park Ridge",
-      "state": "IL",
-      "slug": "park-ridge-il-bilingual-front-office-spanish",
-      "job_page": "https://insurancecareershub.com/j/park-ridge-il-bilingual-front-office-spanish/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/08LPW68JhNg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-26",
-      "ig_url": "likely_posted_verify",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "sZFboBRTXqo=",
-      "label": "Park Ridge IL Sales",
-      "title": "Sales Representative",
-      "city": "Park Ridge",
-      "state": "IL",
-      "slug": "park-ridge-il-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/park-ridge-il-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/sZFboBRTXqo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-25",
-      "ig_url": "ig_error_500_not_on_grid",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "RKyMm8VcTEc=",
       "label": "Tolleson AZ Bilingual",
       "title": "Licensed Bilingual Insurance Customer Service - Spanish",
@@ -1921,14 +1891,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1947,14 +1917,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2282,32 +2252,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/h99xb3cuQng=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-11",
       "ig_url": "https://www.instagram.com/p/Dfm-sFxl5rF/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "kSskQAvtZaE=",
-      "label": "Tempe AZ Bilingual",
-      "title": "Bilingual Insurance Brand Ambassador \u2013 Part-Time Event Sales",
-      "city": "Tempe",
-      "state": "AZ",
-      "slug": "tempe-az-brand-ambassador",
-      "job_page": "https://insurancecareershub.com/j/tempe-az-brand-ambassador/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/kSskQAvtZaE=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-11",
-      "ig_url": "https://www.instagram.com/p/Dfm5WURDVYp/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "9nirFbirIE4=",
-      "label": "Tempe AZ Bilingual",
-      "title": "Bilingual Insurance Sales Representative \u2013 State Farm Team Member",
-      "city": "Tempe",
-      "state": "AZ",
-      "slug": "tempe-az",
-      "job_page": "https://insurancecareershub.com/j/tempe-az/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/9nirFbirIE4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-10",
-      "ig_url": "https://www.instagram.com/p/Dfk6HbiF7wM/",
       "open_check": "apply_now"
     },
     {
@@ -2991,22 +2935,22 @@
       "job_id": "6BZAb10GbZ0=",
       "slug": "moore-ok-insurance-agent-trainee",
       "url": "https://insurancecareershub.com/j/moore-ok-insurance-agent-trainee/",
-      "filled": false,
+      "filled": true,
       "label": "Moore OK Trainee",
       "title": "INSURANCE AGENT TRAINEE",
       "og_image": "https://insurancecareershub.com/assets/jobs/moore-ok-insurance-agent-trainee.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/6BZAb10GbZ0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-12-18"
     },
     {
       "job_id": "YCU8Rdl7Nog=",
       "slug": "oklahoma-city-ok-licensed-property-casualty-insurance-sales",
       "url": "https://insurancecareershub.com/j/oklahoma-city-ok-licensed-property-casualty-insurance-sales/",
-      "filled": false,
+      "filled": true,
       "label": "Oklahoma City OK Sales",
       "title": "Licensed Property & Casualty Insurance Sales",
       "og_image": "https://insurancecareershub.com/assets/jobs/oklahoma-city-ok-licensed-property-casualty-insurance-sales.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/YCU8Rdl7Nog=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-12-18"
     },
     {
@@ -3530,11 +3474,11 @@
       "job_id": "_Z92VNKuj1o=",
       "slug": "role-z92vnk",
       "url": "https://insurancecareershub.com/j/role-z92vnk/",
-      "filled": false,
-      "label": "Tempe AZ Role",
+      "filled": true,
+      "label": "Tempe AZ CSR",
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/_Z92VNKuj1o=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-12-07"
     },
     {
@@ -4234,22 +4178,22 @@
       "job_id": "08LPW68JhNg=",
       "slug": "park-ridge-il-bilingual-front-office-spanish",
       "url": "https://insurancecareershub.com/j/park-ridge-il-bilingual-front-office-spanish/",
-      "filled": false,
+      "filled": true,
       "label": "Park Ridge IL Bilingual",
       "title": "Bilingual Front Office - Spanish",
       "og_image": "https://insurancecareershub.com/assets/jobs/park-ridge-il-bilingual-front-office-spanish.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/08LPW68JhNg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-26"
     },
     {
       "job_id": "sZFboBRTXqo=",
       "slug": "park-ridge-il-sales-rep",
       "url": "https://insurancecareershub.com/j/park-ridge-il-sales-rep/",
-      "filled": false,
+      "filled": true,
       "label": "Park Ridge IL Sales",
       "title": "Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/park-ridge-il-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/sZFboBRTXqo=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-25"
     },
     {
@@ -4894,22 +4838,22 @@
       "job_id": "kSskQAvtZaE=",
       "slug": "tempe-az-brand-ambassador",
       "url": "https://insurancecareershub.com/j/tempe-az-brand-ambassador/",
-      "filled": false,
+      "filled": true,
       "label": "Tempe AZ Bilingual",
       "title": "Bilingual Insurance Brand Ambassador \u2013 Part-Time Event Sales",
       "og_image": "https://insurancecareershub.com/assets/jobs/tempe-az-brand-ambassador.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/kSskQAvtZaE=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-11"
     },
     {
       "job_id": "9nirFbirIE4=",
       "slug": "tempe-az",
       "url": "https://insurancecareershub.com/j/tempe-az/",
-      "filled": false,
+      "filled": true,
       "label": "Tempe AZ Bilingual",
       "title": "Bilingual Insurance Sales Representative \u2013 State Farm Team Member",
       "og_image": "https://insurancecareershub.com/assets/jobs/tempe-az.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/9nirFbirIE4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "fb_tracked": "",
       "date": "2026-11-10"
     },
     {
