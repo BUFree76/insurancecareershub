@@ -1,10 +1,15 @@
 {
-  "updated": "2026-12-23T07:45:37-06:00",
-  "updated_label": "2026-12-23 7:45 AM CT",
+  "updated": "2026-12-23T07:52:31-06:00",
+  "updated_label": "2026-12-23 7:52 AM CT",
   "count": 197,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-kansascity-20261223",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "roundup-albuquerque-20261222",
       "label": "Role",
@@ -43,16 +48,6 @@
     {
       "job_id": "roundup-philadelphia-20261221",
       "label": "Role",
-      "reason": "redirect:https://staffmyagency.com/"
-    },
-    {
-      "job_id": "6BZAb10GbZ0=",
-      "label": "Moore OK Trainee",
-      "reason": "redirect:https://staffmyagency.com/"
-    },
-    {
-      "job_id": "YCU8Rdl7Nog=",
-      "label": "Oklahoma City OK Sales",
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
@@ -106,26 +101,6 @@
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
-      "job_id": "08LPW68JhNg=",
-      "label": "Park Ridge IL Bilingual",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
-      "job_id": "sZFboBRTXqo=",
-      "label": "Park Ridge IL Sales",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
-      "job_id": "kSskQAvtZaE=",
-      "label": "Tempe AZ Bilingual",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
-      "job_id": "9nirFbirIE4=",
-      "label": "Tempe AZ Bilingual",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
       "job_id": "6ATukrFwLHM=",
       "label": "Cumming GA Sales",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
@@ -134,6 +109,7 @@
   "excluded_ids": [
     "(daily ICH cleanup summary)",
     "-6jXtkuGBmE=",
+    "08LPW68JhNg=",
     "0BKTueAkrZ4=",
     "0UoPhvI5y8I=",
     "2IqpIWIVpnQ=",
@@ -151,12 +127,15 @@
     "5ODuA7CzX9k=",
     "5hCKQgQbuQ8=",
     "6APsVvBrovw=",
+    "6BZAb10GbZ0=",
     "6g31p0cnvmI=",
     "6jS7-BkC1S8=",
     "9NE_6iw6fYc=",
     "9NtEiwXaWy8=",
     "9b74OlTLhFA=",
+    "9e_IOMtWBg0=",
     "9jIoqx97VFQ=",
+    "9nirFbirIE4=",
     "9pnIoLVE8NY=",
     "A0xu2l_fCfY=",
     "ANkO4iZY-Y0=",
@@ -169,6 +148,7 @@
     "DLwM-mH_Vjk=",
     "FOId9qPMYIs=",
     "Fn_nKdjLIz4=",
+    "G0TwWHmdQ9k=",
     "GTB2RtaW6sI=",
     "GVtLvEFwNFo=",
     "GX3lZtQ1umA=",
@@ -188,6 +168,7 @@
     "Kc92V5KS31I=",
     "M3Q5F3SdSZ4=",
     "M7yB_XaE3Sw=",
+    "MHSRYNa2iVU=",
     "MJYzqjhmGxs=",
     "MQW_zIj08HY=",
     "Mq4XLS5UhAU=",
@@ -216,6 +197,7 @@
     "XilO2zJZOX8=",
     "XnljGkKQ4LM=",
     "Y6ep-CjRoPE=",
+    "YCU8Rdl7Nog=",
     "YNNOm1Vz2Hg=",
     "YfzRb7eiFuI=",
     "YulEL-0CHxM=",
@@ -250,6 +232,7 @@
     "jiVc1ZZ9Rm0=",
     "k0FK-82giWE=",
     "kCFUuWh8EqU=",
+    "kSskQAvtZaE=",
     "kv4tp_9q_EY=",
     "loYNRJtHsaE=",
     "lwQk5IrZF8c=",
@@ -270,9 +253,11 @@
     "rFpClkYTRPc=",
     "rnr-06iBkWY=",
     "sYbvlGVIWyY=",
+    "sZFboBRTXqo=",
     "sgB4SQ3BUv8=",
     "sqSgN_q1bpQ=",
     "sqiFZ7xHoAM=",
+    "tjVmZFxqxEU=",
     "tlp5KV1SP-Q=",
     "uMCjHMoJ44g=",
     "uuy5d7HOvao=",
@@ -1891,19 +1876,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1912,6 +1884,19 @@
       "slug": "sylvania-oh-commercial-sales",
       "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2855,7 +2840,7 @@
   ],
   "job_pages": [
     {
-      "job_id": "roundup-albuquerque-20261222",
+      "job_id": "roundup-kansascity-20261223",
       "slug": "role-roundu",
       "url": "https://insurancecareershub.com/j/role-roundu/",
       "filled": true,
@@ -2863,7 +2848,7 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "job_id": "vz5z_zpDlqs=",
@@ -2930,28 +2915,6 @@
       "og_image": "https://insurancecareershub.com/assets/jobs/victorville-ca-licensed-insurance-agent.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Ovp8-yeaFX4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-21"
-    },
-    {
-      "job_id": "6BZAb10GbZ0=",
-      "slug": "moore-ok-insurance-agent-trainee",
-      "url": "https://insurancecareershub.com/j/moore-ok-insurance-agent-trainee/",
-      "filled": true,
-      "label": "Moore OK Trainee",
-      "title": "INSURANCE AGENT TRAINEE",
-      "og_image": "https://insurancecareershub.com/assets/jobs/moore-ok-insurance-agent-trainee.jpg",
-      "fb_tracked": "",
-      "date": "2026-12-18"
-    },
-    {
-      "job_id": "YCU8Rdl7Nog=",
-      "slug": "oklahoma-city-ok-licensed-property-casualty-insurance-sales",
-      "url": "https://insurancecareershub.com/j/oklahoma-city-ok-licensed-property-casualty-insurance-sales/",
-      "filled": true,
-      "label": "Oklahoma City OK Sales",
-      "title": "Licensed Property & Casualty Insurance Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/oklahoma-city-ok-licensed-property-casualty-insurance-sales.jpg",
-      "fb_tracked": "",
-      "date": "2026-12-18"
     },
     {
       "job_id": "_TfR0xZD4Yk=",
