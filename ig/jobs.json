@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T12:00:04-06:00",
-  "updated_label": "2026-12-23 12:00 PM CT",
+  "updated": "2026-12-24T07:47:18-06:00",
+  "updated_label": "2026-12-24 7:47 AM CT",
   "count": 179,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
@@ -106,6 +106,16 @@
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
+      "job_id": "oyndxnlk20Q=",
+      "label": "Indianapolis IN Receptionist Front Office",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "nfndqDlaqbY=",
+      "label": "Lehi UT Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
       "job_id": "_Z92VNKuj1o=",
       "label": "Tempe AZ CSR",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
@@ -116,9 +126,99 @@
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
+      "job_id": "gQbNTyHwTyA=",
+      "label": "Chicago IL Bilingual Producer",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
       "job_id": "-y-b6o2l0XY=",
       "label": "Garden City NY Financial",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "hnxas0_C35s=",
+      "label": "Roeland Park KS Bilingual",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "_bBO6Cobejs=",
+      "label": "Roeland Park KS Account Rep",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "X8AWNN33a2c=",
+      "label": "Niantic CT Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "YynpUM59BhY=",
+      "label": "Anaheim Hills CA Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "cQIpwEB9j6A=",
+      "label": "Katy TX Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "gly7-zqMbLk=",
+      "label": "Riverside CA Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "pBeTjJVefWg=",
+      "label": "La Palma CA Bilingual",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "pGWOBmn2U9c=",
+      "label": "Ooltewah TN CSR",
+      "reason": "apply_now_recheck; not in live ICH feed"
+    },
+    {
+      "job_id": "nVdSx4nAslk=",
+      "label": "Columbia MD CSR",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "MVWDlPGMxxM=",
+      "label": "Waukesha WI Bilingual Trainee",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "uJi0p6bSF2o=",
+      "label": "Chicago IL Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "jxtcs7Yfrq0=",
+      "label": "Schaumburg IL Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "7Xgbvods-BU=",
+      "label": "Silver Spring MD Bilingual",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "UBnLiblUUJc=",
+      "label": "Haines City FL Receptionist Front Desk",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "8pr6CSY04Ys=",
+      "label": "Ashburn VA Bilingual",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "L_psLQw8cD8=",
+      "label": "Ashburn VA Sales",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "2YKVj-B-R2k=",
+      "label": "Auburn CA Sales",
+      "reason": "apply_now; not in live ICH feed"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -1834,14 +1934,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1873,14 +1973,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2554,8 +2654,8 @@
       "title": "Sales Representative",
       "city": "Spring",
       "state": "TX",
-      "slug": "spring-tx",
-      "job_page": "https://insurancecareershub.com/j/spring-tx/",
+      "slug": "spring-tx-ugb8zk",
+      "job_page": "https://insurancecareershub.com/j/spring-tx-ugb8zk/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/ugb8ZKTgWJk=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-10-29",
       "ig_url": "https://www.instagram.com/p/DfGHhyQF95U/",
@@ -4794,6 +4894,17 @@
       "og_image": "https://insurancecareershub.com/assets/jobs/irving-tx.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/LbbVisiWK1k=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-10-30"
+    },
+    {
+      "job_id": "ugb8ZKTgWJk=",
+      "slug": "spring-tx-ugb8zk",
+      "url": "https://insurancecareershub.com/j/spring-tx-ugb8zk/",
+      "filled": false,
+      "label": "Spring TX Sales",
+      "title": "Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/spring-tx-ugb8zk.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/ugb8ZKTgWJk=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-10-29"
     },
     {
       "job_id": "AZ3I6ZTXdTE=",
