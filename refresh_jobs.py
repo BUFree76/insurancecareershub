@@ -59,3 +59,13 @@ if len(jobs)<300: sys.exit(f"Only {len(jobs)} jobs found; keeping existing jobs.
 out=os.path.join(os.path.dirname(os.path.abspath(__file__)),"jobs.json")
 json.dump(dict(updated=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),count=len(jobs),jobs=sorted(jobs.values(),key=lambda j:(j["state"],j["city"]))),open(out+".tmp","w"),separators=(",",":"))
 os.replace(out+".tmp",out); print(f"{len(jobs)} jobs from feed ({sum(1 for j in jobs.values() if j['pay'])} with pay) -> {out}")
+# batch 2 (prepared 2026-12-23): drop canceled-client jobs from jobs.json (homepage list) on every rebuild.
+# Reads the newest client export via client-removals-batch2/batch2_filter.py; if the export can't be read it keeps the
+# last known removal list and logs that. Never fails the rebuild: any error here is logged and jobs.json stays as written.
+try:
+    import subprocess
+    _b2 = subprocess.run([sys.executable, os.path.join(os.environ.get("B2_DIR", "/workspace/job-promo/client-removals-batch2"), "batch2_filter.py"), "--filter-jobs-json", out], capture_output=True, text=True, timeout=120)
+    if _b2.stderr.strip(): print(_b2.stderr.strip(), file=sys.stderr)
+    if _b2.returncode != 0: print("batch2 filter exited %d; jobs.json left as written by refresh_jobs.py" % _b2.returncode, file=sys.stderr)
+except Exception as _e:
+    print("batch2 filter failed (%s); jobs.json left as written by refresh_jobs.py" % _e, file=sys.stderr)
