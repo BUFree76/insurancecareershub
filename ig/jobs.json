@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T08:40:48-06:00",
-  "updated_label": "2026-12-24 8:40 AM CT",
-  "count": 175,
+  "updated": "2026-12-24T10:48:23-06:00",
+  "updated_label": "2026-12-24 10:48 AM CT",
+  "count": 176,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -12,6 +12,11 @@
     },
     {
       "job_id": "roundup-spokane-20261224",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-miami-20261224",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
     },
@@ -121,11 +126,6 @@
       "reason": "apply_now; not in live ICH feed"
     },
     {
-      "job_id": "nfndqDlaqbY=",
-      "label": "Lehi UT Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
       "job_id": "_Z92VNKuj1o=",
       "label": "Tempe AZ CSR",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
@@ -171,58 +171,8 @@
       "reason": "apply_now; not in live ICH feed"
     },
     {
-      "job_id": "gly7-zqMbLk=",
-      "label": "Riverside CA Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
       "job_id": "pBeTjJVefWg=",
       "label": "La Palma CA Bilingual",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "pGWOBmn2U9c=",
-      "label": "Ooltewah TN CSR",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "MVWDlPGMxxM=",
-      "label": "Waukesha WI Bilingual Trainee",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "uJi0p6bSF2o=",
-      "label": "Chicago IL Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "jxtcs7Yfrq0=",
-      "label": "Schaumburg IL Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "7Xgbvods-BU=",
-      "label": "Silver Spring MD Bilingual",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "UBnLiblUUJc=",
-      "label": "Haines City FL Receptionist Front Desk",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "8pr6CSY04Ys=",
-      "label": "Ashburn VA Bilingual",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "L_psLQw8cD8=",
-      "label": "Ashburn VA Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "2YKVj-B-R2k=",
-      "label": "Auburn CA Sales",
       "reason": "apply_now; not in live ICH feed"
     },
     {
@@ -242,10 +192,12 @@
     "2F4pRYSDTsw=",
     "2IqpIWIVpnQ=",
     "2Uj1Sn-aOWo=",
+    "2YKVj-B-R2k=",
     "2pOJ7I69UPI=",
     "2pl-Hw5Mt2M=",
     "3K0A5hfkD4M=",
     "3USB2VPMSdE=",
+    "3spKttukbVI=",
     "4c2Jx8_0NMY=",
     "4ggC1Hfqct8=",
     "4qfvrFk0bio=",
@@ -262,7 +214,9 @@
     "6BZAb10GbZ0=",
     "6g31p0cnvmI=",
     "6jS7-BkC1S8=",
+    "7Xgbvods-BU=",
     "7sZO4DwAghI=",
+    "8pr6CSY04Ys=",
     "9NE_6iw6fYc=",
     "9NtEiwXaWy8=",
     "9b74OlTLhFA=",
@@ -294,6 +248,7 @@
     "H-6S4DSgR70=",
     "HCTswD3EdnM=",
     "HiMFbeHxO1Q=",
+    "I3dbQVFgxIE=",
     "IE0U0RseznE=",
     "IIw2dDmcZDc=",
     "Ih0tzn5P47g=",
@@ -306,22 +261,29 @@
     "JmE2-rAQVRs=",
     "KE_e1ueq_Z4=",
     "Kc92V5KS31I=",
+    "L_psLQw8cD8=",
     "M3Q5F3SdSZ4=",
     "M7yB_XaE3Sw=",
     "MHSRYNa2iVU=",
     "MJYzqjhmGxs=",
+    "MMPGTURpX-s=",
     "MQW_zIj08HY=",
+    "MVWDlPGMxxM=",
     "Mq4XLS5UhAU=",
     "MthKFW7BKTA=",
     "N5xS1HM95wM=",
+    "NAyhrlQ-CKc=",
     "NMKvLy6ZBD8=",
     "NSzAijVy1Ko=",
     "NpU0MLsXmy8=",
+    "O0Skf8fzqW0=",
+    "O12dQgWER74=",
     "OMtuLm-PhWM=",
     "ONZeYGSshpg=",
     "OflVjeN4a4E=",
     "PMfuGooeMpU=",
     "PZNdHLGPoqo=",
+    "Peft_KRzgk8=",
     "QFSks5gHszY=",
     "QMg-jM1hWjo=",
     "QYBMknLBNpM=",
@@ -336,6 +298,8 @@
     "Slf-ekzkTjA=",
     "St9hPOi6BIU=",
     "T29mkf3cMPE=",
+    "U4ZWH79lV2c=",
+    "UBnLiblUUJc=",
     "UfIPvJyZEo4=",
     "VE1x6ny7NPk=",
     "VEj8u5l9W_4=",
@@ -351,6 +315,7 @@
     "Y6ep-CjRoPE=",
     "YCU8Rdl7Nog=",
     "YNNOm1Vz2Hg=",
+    "YZIbvJ60mbA=",
     "YfzRb7eiFuI=",
     "YulEL-0CHxM=",
     "ZKJfA4JKKlk=",
@@ -366,6 +331,7 @@
     "bKqrv9gpqMA=",
     "cNJhp8Yv9mg=",
     "cQWvexp2XY8=",
+    "cfPsE0hrBkc=",
     "cmctPmYmyMI=",
     "cr4jPKxpxhM=",
     "d8vHhwN8oJ4=",
@@ -374,10 +340,12 @@
     "d_YpNwW5sgQ=",
     "erfkyDOSrDI=",
     "etHQQ5cQlZE=",
+    "f378fNj9IXo=",
     "fGMXNrAkOQs=",
     "fRvNKsi4JoU=",
     "fgofvjw8Djs=",
     "frVujuzGs8o=",
+    "gly7-zqMbLk=",
     "gwXez75FGy0=",
     "h1lYxkLZkgI=",
     "h3YYi4LHDgw=",
@@ -385,11 +353,14 @@
     "hHl-xBu48IQ=",
     "hzut9EUj3RA=",
     "idfYo3Fqd_s=",
+    "iucaVb2mJQU=",
     "jiVc1ZZ9Rm0=",
+    "jxtcs7Yfrq0=",
     "k0FK-82giWE=",
     "kCFUuWh8EqU=",
     "kSskQAvtZaE=",
     "kv4tp_9q_EY=",
+    "lLrcXE-qBYw=",
     "loYNRJtHsaE=",
     "lwQk5IrZF8c=",
     "mGtVkwOATTQ=",
@@ -397,11 +368,14 @@
     "n2ER7ghkii0=",
     "nByxnibpX04=",
     "nVdSx4nAslk=",
+    "nfndqDlaqbY=",
     "o7AmoWgqyJg=",
     "pA1J-AW1FAA=",
     "pAwP_qlJp-M=",
+    "pGWOBmn2U9c=",
     "pULr2UDsLxE=",
     "pqm2Jh8qQTs=",
+    "q8yeV3OIkU0=",
     "q9VZGSwbCAs=",
     "qFwxUb6kQ4o=",
     "qG6JCoHFEeo=",
@@ -421,6 +395,7 @@
     "tlp5KV1SP-Q=",
     "tvNMCNPBfoI=",
     "uDEwZPO81pQ=",
+    "uJi0p6bSF2o=",
     "uMCjHMoJ44g=",
     "uuy5d7HOvao=",
     "vFKl_IrChHk=",
@@ -439,6 +414,19 @@
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "p76547_ac2c=",
+      "label": "Auburn CA Sales",
+      "title": "Life Insurance Sales Representative",
+      "city": "Auburn",
+      "state": "CA",
+      "slug": "auburn-ca-life-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/auburn-ca-life-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/p76547_ac2c=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-24",
+      "ig_url": "https://www.instagram.com/p/DhVmdk2Db5c/",
+      "open_check": "apply_now"
+    },
     {
       "job_id": "LlWKxi83g5M=",
       "label": "Gulfport MS CSR",
@@ -1935,14 +1923,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1961,19 +1949,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "wgy_D2ShBmo=",
       "label": "Sylvania OH Sales",
       "title": "Commercial Sales Specialist",
@@ -1982,6 +1957,19 @@
       "slug": "sylvania-oh-commercial-sales",
       "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2725,6 +2713,17 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "",
+      "date": "2026-12-24"
+    },
+    {
+      "job_id": "p76547_ac2c=",
+      "slug": "auburn-ca-life-insurance-sales",
+      "url": "https://insurancecareershub.com/j/auburn-ca-life-insurance-sales/",
+      "filled": false,
+      "label": "Auburn CA Sales",
+      "title": "Life Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/auburn-ca-life-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/p76547_ac2c=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-24"
     },
     {
