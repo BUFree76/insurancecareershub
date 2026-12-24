@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T11:05:48-06:00",
-  "updated_label": "2026-12-24 11:05 AM CT",
-  "count": 176,
+  "updated": "2026-12-24T11:47:59-06:00",
+  "updated_label": "2026-12-24 11:47 AM CT",
+  "count": 185,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -17,6 +17,11 @@
     },
     {
       "job_id": "roundup-miami-20261224",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-chicago-20261224",
       "label": "Role",
       "reason": "redirect:https://staffmyagency.com/"
     },
@@ -121,11 +126,6 @@
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
-      "job_id": "oyndxnlk20Q=",
-      "label": "Indianapolis IN Receptionist Front Office",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
       "job_id": "_Z92VNKuj1o=",
       "label": "Tempe AZ CSR",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
@@ -146,31 +146,6 @@
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
-      "job_id": "hnxas0_C35s=",
-      "label": "Roeland Park KS Bilingual",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "_bBO6Cobejs=",
-      "label": "Roeland Park KS Account Rep",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "X8AWNN33a2c=",
-      "label": "Niantic CT Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "YynpUM59BhY=",
-      "label": "Anaheim Hills CA Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "cQIpwEB9j6A=",
-      "label": "Katy TX Sales",
-      "reason": "apply_now; not in live ICH feed"
-    },
-    {
       "job_id": "pBeTjJVefWg=",
       "label": "La Palma CA Bilingual",
       "reason": "apply_now; not in live ICH feed"
@@ -182,10 +157,10 @@
     }
   ],
   "excluded_ids": [
-    "(daily ICH cleanup summary)",
     "-6jXtkuGBmE=",
     "08LPW68JhNg=",
     "0BKTueAkrZ4=",
+    "0NvZk-c1i5Y=",
     "0UoPhvI5y8I=",
     "14OGh1OpqCw=",
     "17yhCPO7qYQ=",
@@ -201,7 +176,6 @@
     "4c2Jx8_0NMY=",
     "4ggC1Hfqct8=",
     "4qfvrFk0bio=",
-    "4wFO-wmH0f4=",
     "4zRWL6LhJHI=",
     "525ZmDYT8n0=",
     "5EBakd5OQCw=",
@@ -212,6 +186,7 @@
     "61ZVRqq5sIw=",
     "6APsVvBrovw=",
     "6BZAb10GbZ0=",
+    "6GGEM8xuhXc=",
     "6g31p0cnvmI=",
     "6jS7-BkC1S8=",
     "7Xgbvods-BU=",
@@ -236,6 +211,7 @@
     "CTwzWUOjtI0=",
     "D1h__Zxn09I=",
     "DLwM-mH_Vjk=",
+    "DWAtVwvHNl4=",
     "E_k7i3ewzgc=",
     "EuwgBB8tx94=",
     "FOId9qPMYIs=",
@@ -252,23 +228,23 @@
     "IE0U0RseznE=",
     "IIw2dDmcZDc=",
     "Ih0tzn5P47g=",
-    "InyEX24IoYw=",
     "IzP3AZ350MI=",
     "J0Fo88ikfEQ=",
     "J9quGM0v2SY=",
+    "JAMpL2-KYWo=",
     "JDRD86CxLbY=",
     "JNUnOtz_cmM=",
     "JmE2-rAQVRs=",
     "KE_e1ueq_Z4=",
-    "Kc92V5KS31I=",
     "L_psLQw8cD8=",
     "M3Q5F3SdSZ4=",
     "M7yB_XaE3Sw=",
     "MHSRYNa2iVU=",
     "MJYzqjhmGxs=",
     "MMPGTURpX-s=",
-    "MQW_zIj08HY=",
     "MVWDlPGMxxM=",
+    "MZY4p0Mz1Ko=",
+    "MontnNUdQoo=",
     "Mq4XLS5UhAU=",
     "MthKFW7BKTA=",
     "N5xS1HM95wM=",
@@ -279,8 +255,8 @@
     "O0Skf8fzqW0=",
     "O12dQgWER74=",
     "OMtuLm-PhWM=",
-    "ONZeYGSshpg=",
     "OflVjeN4a4E=",
+    "PHksR7aWq4g=",
     "PMfuGooeMpU=",
     "PZNdHLGPoqo=",
     "Peft_KRzgk8=",
@@ -306,8 +282,10 @@
     "VJGaktnHK18=",
     "VzSrxhGBhnU=",
     "WRxbmoFD_yk=",
+    "WWl-rth_lKI=",
     "WboLV3FYPMk=",
     "WdM3dPQ4JSw=",
+    "X8AWNN33a2c=",
     "XCC_dKztzMk=",
     "XgW6e932gmU=",
     "XilO2zJZOX8=",
@@ -318,20 +296,24 @@
     "YZIbvJ60mbA=",
     "YfzRb7eiFuI=",
     "YulEL-0CHxM=",
+    "YynpUM59BhY=",
     "ZKJfA4JKKlk=",
     "ZRWdKQvE734=",
     "ZjtXcB6bgoQ=",
     "ZsbNUUIlULI=",
     "_-BebbOGKsM=",
-    "_KlOKEd_r-k=",
+    "_bBO6Cobejs=",
+    "adLeGu8JR3U=",
     "aknnR5lwO0M=",
     "axH2H5Y93Aw=",
     "b-jz_fo7Py4=",
     "b3arroGz9DQ=",
     "bKqrv9gpqMA=",
+    "c5c9C44nX68=",
     "cNJhp8Yv9mg=",
-    "cQWvexp2XY8=",
+    "cQIpwEB9j6A=",
     "cfPsE0hrBkc=",
+    "cgWpGawSz24=",
     "cmctPmYmyMI=",
     "cr4jPKxpxhM=",
     "d8vHhwN8oJ4=",
@@ -345,18 +327,21 @@
     "fRvNKsi4JoU=",
     "fgofvjw8Djs=",
     "frVujuzGs8o=",
+    "g0UEpdOYSAo=",
     "gly7-zqMbLk=",
     "gwXez75FGy0=",
     "h1lYxkLZkgI=",
     "h3YYi4LHDgw=",
     "h6e7bKYzBnc=",
     "hHl-xBu48IQ=",
+    "hnxas0_C35s=",
     "hzut9EUj3RA=",
     "idfYo3Fqd_s=",
     "iucaVb2mJQU=",
     "jiVc1ZZ9Rm0=",
     "jxtcs7Yfrq0=",
     "k0FK-82giWE=",
+    "k3sNs9LPnuo=",
     "kCFUuWh8EqU=",
     "kSskQAvtZaE=",
     "kv4tp_9q_EY=",
@@ -370,9 +355,11 @@
     "nVdSx4nAslk=",
     "nfndqDlaqbY=",
     "o7AmoWgqyJg=",
+    "oyndxnlk20Q=",
     "pA1J-AW1FAA=",
     "pAwP_qlJp-M=",
     "pGWOBmn2U9c=",
+    "pKqwYolsxt4=",
     "pULr2UDsLxE=",
     "pqm2Jh8qQTs=",
     "q8yeV3OIkU0=",
@@ -394,16 +381,15 @@
     "tjVmZFxqxEU=",
     "tlp5KV1SP-Q=",
     "tvNMCNPBfoI=",
+    "u9N-4_JuiUs=",
     "uDEwZPO81pQ=",
     "uJi0p6bSF2o=",
     "uMCjHMoJ44g=",
     "uuy5d7HOvao=",
     "vFKl_IrChHk=",
     "vLPvFcp91GY=",
-    "vkpcoIg6dBA=",
     "vx2fyr0JvIw=",
     "wPHDMh5USfM=",
-    "wSA_0X4OBAs=",
     "w_lOaqEF4qk=",
     "wci2lWqbjPk=",
     "wm0p43qTHng=",
@@ -425,6 +411,19 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/p76547_ac2c=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-24",
       "ig_url": "https://www.instagram.com/p/DhVmdk2Db5c/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "uSyGC20uoI4=",
+      "label": "Melbourne FL Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "city": "Melbourne",
+      "state": "FL",
+      "slug": "melbourne-fl-licensed-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/melbourne-fl-licensed-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/uSyGC20uoI4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-24",
+      "ig_url": "https://www.instagram.com/p/DhVwmY7nw2A/",
       "open_check": "apply_now"
     },
     {
@@ -1546,19 +1545,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "JAMpL2-KYWo=",
-      "label": "Glen Head NY Sales",
-      "title": "Licensed Insurance Sales Representative",
-      "city": "Glen Head",
-      "state": "NY",
-      "slug": "glen-head-ny-licensed-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/glen-head-ny-licensed-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/JAMpL2-KYWo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-02",
-      "ig_url": "https://www.instagram.com/p/DgdeEDrDWQr/",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "mmWnAidb2QU=",
       "label": "Morristown NJ Sales",
       "title": "Entry Level Sales",
@@ -1923,19 +1909,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "nSY_6NEAaBU=",
       "label": "Staten Island NY Account Rep",
       "title": "Account Representative - State Farm Agent Team Member",
@@ -1949,14 +1922,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1970,6 +1943,19 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2131,6 +2117,84 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "cQWvexp2XY8=",
+      "label": "Tucson AZ Account Rep",
+      "title": "Insurance Account Representative",
+      "city": "Tucson",
+      "state": "AZ",
+      "slug": "tucson-az-account-rep",
+      "job_page": "https://insurancecareershub.com/j/tucson-az-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/cQWvexp2XY8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-16",
+      "ig_url": "https://www.instagram.com/p/Dfzug21l35H/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "MQW_zIj08HY=",
+      "label": "Riverside CA Bilingual",
+      "title": "Bilingual Licensed Insurance Sales Representative - Spanish",
+      "city": "Riverside",
+      "state": "CA",
+      "slug": "riverside-ca-bilingual-licensed-sales",
+      "job_page": "https://insurancecareershub.com/j/riverside-ca-bilingual-licensed-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/MQW_zIj08HY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-16",
+      "ig_url": "https://www.instagram.com/p/DfzsDXiF_8L/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "_KlOKEd_r-k=",
+      "label": "Riverside CA Bilingual",
+      "title": "Bilingual (Spanish) Telemarketer - State Farm Agent Team Member",
+      "city": "Riverside",
+      "state": "CA",
+      "slug": "riverside-ca-bilingual-telemarketer",
+      "job_page": "https://insurancecareershub.com/j/riverside-ca-bilingual-telemarketer/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/_KlOKEd_r-k=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-16",
+      "ig_url": "https://www.instagram.com/p/DfzhMedFzBY/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wSA_0X4OBAs=",
+      "label": "Madison WI Sales",
+      "title": "Entry Level Sales \u2013 Financial Services",
+      "city": "Madison",
+      "state": "WI",
+      "slug": "madison-wi-entry-level",
+      "job_page": "https://insurancecareershub.com/j/madison-wi-entry-level/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wSA_0X4OBAs=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-16",
+      "ig_url": "https://www.instagram.com/p/DfzeiBjl8Hw/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "InyEX24IoYw=",
+      "label": "Tucson AZ Sales",
+      "title": "Remote Insurance Sales Representative",
+      "city": "Tucson",
+      "state": "AZ",
+      "slug": "tucson-az-remote-sales",
+      "job_page": "https://insurancecareershub.com/j/tucson-az-remote-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/InyEX24IoYw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-13",
+      "ig_url": "https://www.instagram.com/p/DfsGjjQl3Ff/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "ONZeYGSshpg=",
+      "label": "Madison WI Sales",
+      "title": "Property & Casualty Insurance Sales",
+      "city": "Madison",
+      "state": "WI",
+      "slug": "madison-wi-pc-sales",
+      "job_page": "https://insurancecareershub.com/j/madison-wi-pc-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/ONZeYGSshpg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-13",
+      "ig_url": "https://www.instagram.com/p/DfsEGJVF_dP/",
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "-eFKB1T1OYg=",
       "label": "Abilene TX Sales",
       "title": "Entry Level Sales",
@@ -2141,6 +2205,32 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/-eFKB1T1OYg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-13",
       "ig_url": "https://www.instagram.com/p/DfsBms4F5Ka/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "Kc92V5KS31I=",
+      "label": "Wichita Falls TX Sales",
+      "title": "Entry Level Sales",
+      "city": "Wichita Falls",
+      "state": "TX",
+      "slug": "wichita-falls-tx-2",
+      "job_page": "https://insurancecareershub.com/j/wichita-falls-tx-2/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Kc92V5KS31I=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-13",
+      "ig_url": "https://www.instagram.com/p/Dfr_FvBF0kJ/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "4wFO-wmH0f4=",
+      "label": "Denton TX Sales",
+      "title": "Entry Level Sales",
+      "city": "Denton",
+      "state": "TX",
+      "slug": "denton-tx",
+      "job_page": "https://insurancecareershub.com/j/denton-tx/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/4wFO-wmH0f4=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-13",
+      "ig_url": "https://www.instagram.com/p/Dfr8oq2FzCu/",
       "open_check": "apply_now"
     },
     {
@@ -2336,6 +2426,19 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/XbRmLu_8DOo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-06",
       "ig_url": "https://www.instagram.com/p/DfZ3_XFl88j/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "vkpcoIg6dBA=",
+      "label": "Kaufman TX Account Rep",
+      "title": "Property & Casualty Insurance Account Representative",
+      "city": "Kaufman",
+      "state": "TX",
+      "slug": "kaufman-tx",
+      "job_page": "https://insurancecareershub.com/j/kaufman-tx/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/vkpcoIg6dBA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-06",
+      "ig_url": "https://www.instagram.com/p/DfZ06u9F6Zs/",
       "open_check": "apply_now"
     },
     {
@@ -2724,6 +2827,17 @@
       "title": "Life Insurance Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/auburn-ca-life-insurance-sales.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/p76547_ac2c=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-24"
+    },
+    {
+      "job_id": "uSyGC20uoI4=",
+      "slug": "melbourne-fl-licensed-insurance-sales",
+      "url": "https://insurancecareershub.com/j/melbourne-fl-licensed-insurance-sales/",
+      "filled": false,
+      "label": "Melbourne FL Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/melbourne-fl-licensed-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/uSyGC20uoI4=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-24"
     },
     {
@@ -4583,6 +4697,17 @@
       "title": "Bilingual Insurance Sales Representative (Spanish) \u2013 Entry Level \u2013 Dennis Donnelly State Farm",
       "og_image": "https://insurancecareershub.com/assets/jobs/largo-md.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/XbRmLu_8DOo=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-11-06"
+    },
+    {
+      "job_id": "vkpcoIg6dBA=",
+      "slug": "kaufman-tx",
+      "url": "https://insurancecareershub.com/j/kaufman-tx/",
+      "filled": false,
+      "label": "Kaufman TX Account Rep",
+      "title": "Property & Casualty Insurance Account Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/kaufman-tx.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/vkpcoIg6dBA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-11-06"
     },
     {
