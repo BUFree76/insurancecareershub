@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-24T11:47:59-06:00",
   "updated_label": "2026-12-24 11:47 AM CT",
-  "count": 185,
+  "count": 184,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -1516,19 +1516,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/6jTc930sd-M=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-02",
       "ig_url": "https://www.instagram.com/p/Dgdk_zfjeos/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "NiDGhmQt0tc=",
-      "label": "Tucson AZ Sales",
-      "title": "Property & Casualty Licensed Insurance Sales",
-      "city": "Tucson",
-      "state": "AZ",
-      "slug": "tucson-az-pc-licensed-insurance-sales",
-      "job_page": "https://insurancecareershub.com/j/tucson-az-pc-licensed-insurance-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/NiDGhmQt0tc=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-02",
-      "ig_url": "https://www.instagram.com/p/DgdirVwjPZ2/",
       "open_check": "apply_now"
     },
     {
@@ -3795,17 +3782,6 @@
       "title": "Insurance Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/midland-tx-insurance-sales-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/6jTc930sd-M=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-02"
-    },
-    {
-      "job_id": "NiDGhmQt0tc=",
-      "slug": "tucson-az-pc-licensed-insurance-sales",
-      "url": "https://insurancecareershub.com/j/tucson-az-pc-licensed-insurance-sales/",
-      "filled": false,
-      "label": "Tucson AZ Sales",
-      "title": "Property & Casualty Licensed Insurance Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/tucson-az-pc-licensed-insurance-sales.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/NiDGhmQt0tc=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-02"
     },
     {
