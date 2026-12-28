@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T11:47:59-06:00",
-  "updated_label": "2026-12-24 11:47 AM CT",
-  "count": 184,
+  "updated": "2026-12-28T07:58:44-06:00",
+  "updated_label": "2026-12-28 7:58 AM CT",
+  "count": 183,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -146,9 +146,24 @@
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
+      "job_id": "NiDGhmQt0tc=",
+      "label": "Tucson AZ Sales",
+      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
       "job_id": "pBeTjJVefWg=",
       "label": "La Palma CA Bilingual",
       "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "puRYObgI3CE=",
+      "label": "Miami FL CSR",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "AO-htSTHbww=",
+      "label": "Miami FL Sales",
+      "reason": "redirect:https://staffmyagency.com/"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -231,7 +246,6 @@
     "IzP3AZ350MI=",
     "J0Fo88ikfEQ=",
     "J9quGM0v2SY=",
-    "JAMpL2-KYWo=",
     "JDRD86CxLbY=",
     "JNUnOtz_cmM=",
     "JmE2-rAQVRs=",
@@ -337,6 +351,7 @@
     "hnxas0_C35s=",
     "hzut9EUj3RA=",
     "idfYo3Fqd_s=",
+    "ilIDt06HiTM=",
     "iucaVb2mJQU=",
     "jiVc1ZZ9Rm0=",
     "jxtcs7Yfrq0=",
@@ -1532,6 +1547,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "JAMpL2-KYWo=",
+      "label": "Glen Head NY Sales",
+      "title": "Licensed Insurance Sales Representative",
+      "city": "Glen Head",
+      "state": "NY",
+      "slug": "glen-head-ny-licensed-sales-rep",
+      "job_page": "https://insurancecareershub.com/j/glen-head-ny-licensed-sales-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/JAMpL2-KYWo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-02",
+      "ig_url": "https://www.instagram.com/p/DgdeEDrDWQr/",
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "mmWnAidb2QU=",
       "label": "Morristown NJ Sales",
       "title": "Entry Level Sales",
@@ -1750,7 +1778,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/OjeMIpC5UVg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-26",
       "ig_url": "ig_pending",
-      "open_check": "apply_now"
+      "open_check": "apply_now_recheck"
     },
     {
       "job_id": "2gH52hcmELw=",
@@ -1922,19 +1950,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -1943,6 +1958,19 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2660,32 +2688,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/WlsERxEEeU0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-10-30",
       "ig_url": "https://www.instagram.com/p/DfIc8vwl4DS/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "puRYObgI3CE=",
-      "label": "Miami FL CSR",
-      "title": "Licensed Insurance Customer Service",
-      "city": "Miami",
-      "state": "FL",
-      "slug": "miami-fl-service",
-      "job_page": "https://insurancecareershub.com/j/miami-fl-service/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/puRYObgI3CE=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-10-30",
-      "ig_url": "https://www.instagram.com/p/DfIabiEl39c/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "AO-htSTHbww=",
-      "label": "Miami FL Sales",
-      "title": "Sales Representative",
-      "city": "Miami",
-      "state": "FL",
-      "slug": "miami-fl-sales",
-      "job_page": "https://insurancecareershub.com/j/miami-fl-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/AO-htSTHbww=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-10-30",
-      "ig_url": "https://www.instagram.com/p/DfHsQiEF8j_/",
       "open_check": "apply_now"
     },
     {
@@ -4882,28 +4884,6 @@
       "title": "Insurance Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/tacoma-wa.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/WlsERxEEeU0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-10-30"
-    },
-    {
-      "job_id": "puRYObgI3CE=",
-      "slug": "miami-fl-service",
-      "url": "https://insurancecareershub.com/j/miami-fl-service/",
-      "filled": false,
-      "label": "Miami FL CSR",
-      "title": "Licensed Insurance Customer Service",
-      "og_image": "https://insurancecareershub.com/assets/jobs/miami-fl-service.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/puRYObgI3CE=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-10-30"
-    },
-    {
-      "job_id": "AO-htSTHbww=",
-      "slug": "miami-fl-sales",
-      "url": "https://insurancecareershub.com/j/miami-fl-sales/",
-      "filled": false,
-      "label": "Miami FL Sales",
-      "title": "Sales Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/miami-fl-sales.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/AO-htSTHbww=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-10-30"
     },
     {
