@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-28T07:58:44-06:00",
-  "updated_label": "2026-12-28 7:58 AM CT",
-  "count": 183,
+  "updated": "2026-12-28T11:42:24-06:00",
+  "updated_label": "2026-12-28 11:42 AM CT",
+  "count": 185,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-nyc-20261228",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-miami-20261228",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-chicago-20261228",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-dc-20261228",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "roundup-neworleans-20261224",
       "label": "Role",
@@ -146,24 +166,9 @@
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
     },
     {
-      "job_id": "NiDGhmQt0tc=",
-      "label": "Tucson AZ Sales",
-      "reason": "redirect:https://staffmyagency.com/_recheck_fail"
-    },
-    {
       "job_id": "pBeTjJVefWg=",
       "label": "La Palma CA Bilingual",
       "reason": "apply_now; not in live ICH feed"
-    },
-    {
-      "job_id": "puRYObgI3CE=",
-      "label": "Miami FL CSR",
-      "reason": "redirect:https://staffmyagency.com/"
-    },
-    {
-      "job_id": "AO-htSTHbww=",
-      "label": "Miami FL Sales",
-      "reason": "redirect:https://staffmyagency.com/"
     },
     {
       "job_id": "6ATukrFwLHM=",
@@ -216,8 +221,8 @@
     "9pnIoLVE8NY=",
     "A0xu2l_fCfY=",
     "ANkO4iZY-Y0=",
+    "AO-htSTHbww=",
     "AQgohs-Olwk=",
-    "A_5vTFOXGck=",
     "Akhn0iiynhQ=",
     "B9KpYKUoH28=",
     "C4PeRJYQ0Gc=",
@@ -265,6 +270,7 @@
     "NAyhrlQ-CKc=",
     "NMKvLy6ZBD8=",
     "NSzAijVy1Ko=",
+    "NiDGhmQt0tc=",
     "NpU0MLsXmy8=",
     "O0Skf8fzqW0=",
     "O12dQgWER74=",
@@ -279,6 +285,7 @@
     "QYBMknLBNpM=",
     "RAIwUSwU_Is=",
     "RWFQ5Pq6C5Q=",
+    "ReCX4fQDmEY=",
     "RgrrSWJDnRg=",
     "Rz3eXhQg7DU=",
     "S-0r23Wpm5c=",
@@ -295,6 +302,7 @@
     "VEj8u5l9W_4=",
     "VJGaktnHK18=",
     "VzSrxhGBhnU=",
+    "WIITLP17V-4=",
     "WRxbmoFD_yk=",
     "WWl-rth_lKI=",
     "WboLV3FYPMk=",
@@ -377,6 +385,7 @@
     "pKqwYolsxt4=",
     "pULr2UDsLxE=",
     "pqm2Jh8qQTs=",
+    "puRYObgI3CE=",
     "q8yeV3OIkU0=",
     "q9VZGSwbCAs=",
     "qFwxUb6kQ4o=",
@@ -415,6 +424,32 @@
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "K06MDFqP3C0=",
+      "label": "Kerrville TX Sales",
+      "title": "Insurance Sales Representative",
+      "city": "Kerrville",
+      "state": "TX",
+      "slug": "kerrville-tx-insurance-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/kerrville-tx-insurance-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/K06MDFqP3C0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-28",
+      "ig_url": "https://www.instagram.com/p/DhgAV9ODVRC/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "7YzX8QCq3BI=",
+      "label": "Palm Springs CA Sales",
+      "title": "Property & Casualty Licensed Insurance Sales",
+      "city": "Palm Springs",
+      "state": "CA",
+      "slug": "palm-springs-ca-property-casualty-licensed-insurance-sales",
+      "job_page": "https://insurancecareershub.com/j/palm-springs-ca-property-casualty-licensed-insurance-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/7YzX8QCq3BI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-28",
+      "ig_url": "https://www.instagram.com/p/DhgDqG3jlft/",
+      "open_check": "apply_now"
+    },
     {
       "job_id": "p76547_ac2c=",
       "label": "Auburn CA Sales",
@@ -1778,7 +1813,7 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/OjeMIpC5UVg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-26",
       "ig_url": "ig_pending",
-      "open_check": "apply_now_recheck"
+      "open_check": "apply_now"
     },
     {
       "job_id": "2gH52hcmELw=",
@@ -1924,32 +1959,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "nSY_6NEAaBU=",
-      "label": "Staten Island NY Account Rep",
-      "title": "Account Representative - State Farm Agent Team Member",
-      "city": "Staten Island",
-      "state": "NY",
-      "slug": "staten-island-ny-account-rep",
-      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -1963,6 +1972,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "nSY_6NEAaBU=",
+      "label": "Staten Island NY Account Rep",
+      "title": "Account Representative - State Farm Agent Team Member",
+      "city": "Staten Island",
+      "state": "NY",
+      "slug": "staten-island-ny-account-rep",
+      "job_page": "https://insurancecareershub.com/j/staten-island-ny-account-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/nSY_6NEAaBU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1971,6 +1993,19 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2797,7 +2832,7 @@
   ],
   "job_pages": [
     {
-      "job_id": "roundup-neworleans-20261224",
+      "job_id": "roundup-nyc-20261228",
       "slug": "role-roundu",
       "url": "https://insurancecareershub.com/j/role-roundu/",
       "filled": true,
@@ -2805,7 +2840,29 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
+    },
+    {
+      "job_id": "K06MDFqP3C0=",
+      "slug": "kerrville-tx-insurance-sales-representative",
+      "url": "https://insurancecareershub.com/j/kerrville-tx-insurance-sales-representative/",
+      "filled": false,
+      "label": "Kerrville TX Sales",
+      "title": "Insurance Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/kerrville-tx-insurance-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/K06MDFqP3C0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-28"
+    },
+    {
+      "job_id": "7YzX8QCq3BI=",
+      "slug": "palm-springs-ca-property-casualty-licensed-insurance-sales",
+      "url": "https://insurancecareershub.com/j/palm-springs-ca-property-casualty-licensed-insurance-sales/",
+      "filled": false,
+      "label": "Palm Springs CA Sales",
+      "title": "Property & Casualty Licensed Insurance Sales",
+      "og_image": "https://insurancecareershub.com/assets/jobs/palm-springs-ca-property-casualty-licensed-insurance-sales.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/7YzX8QCq3BI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-28"
     },
     {
       "job_id": "p76547_ac2c=",
