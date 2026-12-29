@@ -1,10 +1,35 @@
 {
-  "updated": "2026-12-29T07:52:01-06:00",
-  "updated_label": "2026-12-29 7:52 AM CT",
-  "count": 182,
+  "updated": "2026-12-29T11:52:48-06:00",
+  "updated_label": "2026-12-29 11:52 AM CT",
+  "count": 179,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-atlanta-20261229",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-dfw-20261229",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-phoenix-20261229",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-houston-20261229",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-naples-20261229",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "roundup-nyc-20261228",
       "label": "Role",
@@ -146,6 +171,21 @@
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
+      "job_id": "qxZhcgSjyig=",
+      "label": "Dallas TX Sales",
+      "reason": "apply_now; not in live ICH feed and not in live JobSearch"
+    },
+    {
+      "job_id": "9TYgORZHhJ8=",
+      "label": "Phoenix AZ Sales",
+      "reason": "apply_now; not in live ICH feed and not in live JobSearch"
+    },
+    {
+      "job_id": "iRp_aU38gEQ=",
+      "label": "Kansas City KS Sales",
+      "reason": "apply_now; not in live ICH feed and not in live JobSearch"
+    },
+    {
       "job_id": "_Z92VNKuj1o=",
       "label": "Tempe AZ CSR",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
@@ -164,6 +204,11 @@
       "job_id": "-y-b6o2l0XY=",
       "label": "Garden City NY Financial",
       "reason": "redirect:https://staffmyagency.com/_recheck_fail"
+    },
+    {
+      "job_id": "1gZktL7lIow=",
+      "label": "Kansas City KS Sales",
+      "reason": "apply_now; not in live ICH feed and not in live JobSearch"
     },
     {
       "job_id": "pBeTjJVefWg=",
@@ -412,6 +457,7 @@
     "uDEwZPO81pQ=",
     "uJi0p6bSF2o=",
     "uMCjHMoJ44g=",
+    "uaidAYpplgw=",
     "uuy5d7HOvao=",
     "vFKl_IrChHk=",
     "vLPvFcp91GY=",
@@ -427,6 +473,19 @@
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "eD94AAg7oeg=",
+      "label": "Ashburn VA Bilingual",
+      "title": "Bilingual Insurance Customer Service - Spanish",
+      "city": "Ashburn",
+      "state": "VA",
+      "slug": "ashburn-va-bilingual-insurance-customer-service-spanish",
+      "job_page": "https://insurancecareershub.com/j/ashburn-va-bilingual-insurance-customer-service-spanish/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/eD94AAg7oeg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-29",
+      "ig_url": "https://www.instagram.com/p/DhinRuTgKyd/",
+      "open_check": "apply_now"
+    },
     {
       "job_id": "K06MDFqP3C0=",
       "label": "Kerrville TX Sales",
@@ -987,32 +1046,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "qxZhcgSjyig=",
-      "label": "Dallas TX Sales",
-      "title": "Direct Sales Representative: Base Pay + Uncapped Incentive",
-      "city": "Dallas",
-      "state": "TX",
-      "slug": "dallas-tx-direct-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/dallas-tx-direct-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qxZhcgSjyig=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-10",
-      "ig_url": "ig_media_id:18004071371822579",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "9TYgORZHhJ8=",
-      "label": "Phoenix AZ Sales",
-      "title": "Insurance Sales Rep - Paid Licensing and Training - Base + Uncapped Commission",
-      "city": "Phoenix",
-      "state": "AZ",
-      "slug": "phoenix-az-paid-licensing-training-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/phoenix-az-paid-licensing-training-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-10",
-      "ig_url": "ig_media_id:18095561948437620",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "IJXHEHn5Oew=",
       "label": "Phoenix AZ Sales",
       "title": "LICENSED Direct Sales Rep - Base Pay + Uncapped Incentive",
@@ -1140,19 +1173,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/Kavua9VIwhA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-08",
       "ig_url": "ig_media_id:18501953113129464",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "iRp_aU38gEQ=",
-      "label": "Kansas City KS Sales",
-      "title": "Licensed Direct Sales Representative : Base Pay + Uncapped Commissions",
-      "city": "Kansas City",
-      "state": "KS",
-      "slug": "kansas-city-ks-farmers-direct-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/kansas-city-ks-farmers-direct-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/iRp_aU38gEQ=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-08",
-      "ig_url": "ig_media_id:18475046665139033",
       "open_check": "apply_now"
     },
     {
@@ -1374,19 +1394,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/mDxAPTd88ZM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-07",
       "ig_url": "ig_media_id:17884329396543860",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "1gZktL7lIow=",
-      "label": "Kansas City KS Sales",
-      "title": "Licensed Direct Sales Representative - Base Pay + Uncapped Commissions (Remote)",
-      "city": "Kansas City",
-      "state": "KS",
-      "slug": "kansas-city-ks-licensed-direct-sales-representative",
-      "job_page": "https://insurancecareershub.com/j/kansas-city-ks-licensed-direct-sales-representative/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/1gZktL7lIow=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-07",
-      "ig_url": "ig_media_id:18134410363882978",
       "open_check": "apply_now"
     },
     {
@@ -1949,14 +1956,14 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -1975,19 +1982,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1996,6 +1990,19 @@
       "slug": "houston-tx-outside-sales",
       "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2796,7 +2803,7 @@
   ],
   "job_pages": [
     {
-      "job_id": "roundup-nyc-20261228",
+      "job_id": "roundup-atlanta-20261229",
       "slug": "role-roundu",
       "url": "https://insurancecareershub.com/j/role-roundu/",
       "filled": true,
@@ -2804,7 +2811,18 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
+    },
+    {
+      "job_id": "eD94AAg7oeg=",
+      "slug": "ashburn-va-bilingual-insurance-customer-service-spanish",
+      "url": "https://insurancecareershub.com/j/ashburn-va-bilingual-insurance-customer-service-spanish/",
+      "filled": false,
+      "label": "Ashburn VA Bilingual",
+      "title": "Bilingual Insurance Customer Service - Spanish",
+      "og_image": "https://insurancecareershub.com/assets/jobs/ashburn-va-bilingual-insurance-customer-service-spanish.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/eD94AAg7oeg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-29"
     },
     {
       "job_id": "K06MDFqP3C0=",
@@ -3280,28 +3298,6 @@
       "date": "2026-12-10"
     },
     {
-      "job_id": "qxZhcgSjyig=",
-      "slug": "dallas-tx-direct-sales-representative",
-      "url": "https://insurancecareershub.com/j/dallas-tx-direct-sales-representative/",
-      "filled": false,
-      "label": "Dallas TX Sales",
-      "title": "Direct Sales Representative: Base Pay + Uncapped Incentive",
-      "og_image": "https://insurancecareershub.com/assets/jobs/dallas-tx-direct-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/qxZhcgSjyig=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-10"
-    },
-    {
-      "job_id": "9TYgORZHhJ8=",
-      "slug": "phoenix-az-paid-licensing-training-sales-rep",
-      "url": "https://insurancecareershub.com/j/phoenix-az-paid-licensing-training-sales-rep/",
-      "filled": false,
-      "label": "Phoenix AZ Sales",
-      "title": "Insurance Sales Rep - Paid Licensing and Training - Base + Uncapped Commission",
-      "og_image": "https://insurancecareershub.com/assets/jobs/phoenix-az-paid-licensing-training-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/9TYgORZHhJ8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-10"
-    },
-    {
       "job_id": "IJXHEHn5Oew=",
       "slug": "phoenix-az-licensed-direct-sales-rep",
       "url": "https://insurancecareershub.com/j/phoenix-az-licensed-direct-sales-rep/",
@@ -3409,17 +3405,6 @@
       "title": "Insurance Sales - State Farm experience preferred",
       "og_image": "https://insurancecareershub.com/assets/jobs/pembroke-pines-fl-insurance-sales.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/Kavua9VIwhA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-08"
-    },
-    {
-      "job_id": "iRp_aU38gEQ=",
-      "slug": "kansas-city-ks-farmers-direct-sales-representative",
-      "url": "https://insurancecareershub.com/j/kansas-city-ks-farmers-direct-sales-representative/",
-      "filled": false,
-      "label": "Kansas City KS Sales",
-      "title": "Licensed Direct Sales Representative : Base Pay + Uncapped Commissions",
-      "og_image": "https://insurancecareershub.com/assets/jobs/kansas-city-ks-farmers-direct-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/iRp_aU38gEQ=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-08"
     },
     {
@@ -3640,17 +3625,6 @@
       "title": "Financial Services Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/auburn-ca-financial-services-representative.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/mDxAPTd88ZM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-07"
-    },
-    {
-      "job_id": "1gZktL7lIow=",
-      "slug": "kansas-city-ks-licensed-direct-sales-representative",
-      "url": "https://insurancecareershub.com/j/kansas-city-ks-licensed-direct-sales-representative/",
-      "filled": false,
-      "label": "Kansas City KS Sales",
-      "title": "Licensed Direct Sales Representative - Base Pay + Uncapped Commissions (Remote)",
-      "og_image": "https://insurancecareershub.com/assets/jobs/kansas-city-ks-licensed-direct-sales-representative.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/1gZktL7lIow=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-07"
     },
     {
