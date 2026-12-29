@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-28T11:42:24-06:00",
   "updated_label": "2026-12-28 11:42 AM CT",
-  "count": 185,
+  "count": 182,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -656,19 +656,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/PpifNXoeX1k=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-17",
       "ig_url": "https://www.instagram.com/p/DhDb0pIHjNz/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "anpg3DOoAW8=",
-      "label": "Louisville KY Bilingual",
-      "title": "Bilingual Telemarketer - Spanish",
-      "city": "Louisville",
-      "state": "KY",
-      "slug": "louisville-ky-bilingual-telemarketer-spanish",
-      "job_page": "https://insurancecareershub.com/j/louisville-ky-bilingual-telemarketer-spanish/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/anpg3DOoAW8=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-17",
-      "ig_url": "https://www.instagram.com/p/DhDZv_Zjia0/",
       "open_check": "apply_now"
     },
     {
@@ -2622,32 +2609,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "YBsUHnFg9mg=",
-      "label": "Albuquerque NM Trainee",
-      "title": "Insurance Agent Trainee",
-      "city": "Albuquerque",
-      "state": "NM",
-      "slug": "albuquerque-nm-trainee",
-      "job_page": "https://insurancecareershub.com/j/albuquerque-nm-trainee/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/YBsUHnFg9mg=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-02",
-      "ig_url": "https://www.instagram.com/p/DfQXM9aF7hI/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "1oWCt86_ajM=",
-      "label": "Albuquerque NM Sales",
-      "title": "Licensed Insurance Sales",
-      "city": "Albuquerque",
-      "state": "NM",
-      "slug": "albuquerque-nm-licensed",
-      "job_page": "https://insurancecareershub.com/j/albuquerque-nm-licensed/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/1oWCt86_ajM=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-02",
-      "ig_url": "https://www.instagram.com/p/DfQU83Sl5y_/",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "-ZGteCT9rdA=",
       "label": "Mountain Brook AL Sales",
       "title": "Insurance Sales Representative",
@@ -3038,17 +2999,6 @@
       "title": "Property & Casualty Licensed Insurance Sales",
       "og_image": "https://insurancecareershub.com/assets/jobs/niantic-ct-property-casualty-licensed-insurance-sales.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/PpifNXoeX1k=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-17"
-    },
-    {
-      "job_id": "anpg3DOoAW8=",
-      "slug": "louisville-ky-bilingual-telemarketer-spanish",
-      "url": "https://insurancecareershub.com/j/louisville-ky-bilingual-telemarketer-spanish/",
-      "filled": false,
-      "label": "Louisville KY Bilingual",
-      "title": "Bilingual Telemarketer - Spanish",
-      "og_image": "https://insurancecareershub.com/assets/jobs/louisville-ky-bilingual-telemarketer-spanish.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/anpg3DOoAW8=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-17"
     },
     {
@@ -4853,28 +4803,6 @@
       "title": "Life Insurance Specialist",
       "og_image": "https://insurancecareershub.com/assets/jobs/oak-park-il-life.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/6d3cv2W1Wos=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-11-02"
-    },
-    {
-      "job_id": "YBsUHnFg9mg=",
-      "slug": "albuquerque-nm-trainee",
-      "url": "https://insurancecareershub.com/j/albuquerque-nm-trainee/",
-      "filled": false,
-      "label": "Albuquerque NM Trainee",
-      "title": "Insurance Agent Trainee",
-      "og_image": "https://insurancecareershub.com/assets/jobs/albuquerque-nm-trainee.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/YBsUHnFg9mg=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-11-02"
-    },
-    {
-      "job_id": "1oWCt86_ajM=",
-      "slug": "albuquerque-nm-licensed",
-      "url": "https://insurancecareershub.com/j/albuquerque-nm-licensed/",
-      "filled": false,
-      "label": "Albuquerque NM Sales",
-      "title": "Licensed Insurance Sales",
-      "og_image": "https://insurancecareershub.com/assets/jobs/albuquerque-nm-licensed.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/1oWCt86_ajM=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-11-02"
     },
     {
