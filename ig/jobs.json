@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-30T07:49:23-06:00",
-  "updated_label": "2026-12-30 7:49 AM CT",
-  "count": 175,
+  "updated": "2026-12-30T11:45:28-06:00",
+  "updated_label": "2026-12-30 11:45 AM CT",
+  "count": 177,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
+    {
+      "job_id": "roundup-la-20261230",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-philadelphia-20261230",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
+    {
+      "job_id": "roundup-spokane-20261230",
+      "label": "Role",
+      "reason": "redirect:https://staffmyagency.com/"
+    },
     {
       "job_id": "roundup-atlanta-20261229",
       "label": "Role",
@@ -331,6 +346,7 @@
     "S-0r23Wpm5c=",
     "S2V9XN6d3GA=",
     "SGA_9YOHHW0=",
+    "SRUQXf8dBPg=",
     "SSAeDFSSHn0=",
     "Slf-ekzkTjA=",
     "St9hPOi6BIU=",
@@ -475,6 +491,32 @@
     "zVO1h7wAG88="
   ],
   "jobs": [
+    {
+      "job_id": "BdiZM94JGSs=",
+      "label": "Ooltewah TN Account Rep",
+      "title": "Insurance Account Representative",
+      "city": "Ooltewah",
+      "state": "TN",
+      "slug": "ooltewah-tn-insurance-account-representative",
+      "job_page": "https://insurancecareershub.com/j/ooltewah-tn-insurance-account-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/BdiZM94JGSs=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-30",
+      "ig_url": "https://www.instagram.com/p/DhlJcH2jbto/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "xdZp75eDPIw=",
+      "label": "Melbourne FL Sales",
+      "title": "Sales Representative",
+      "city": "Melbourne",
+      "state": "FL",
+      "slug": "melbourne-fl-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/melbourne-fl-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/xdZp75eDPIw=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-30",
+      "ig_url": "https://www.instagram.com/p/DhlNeyvDYAg/",
+      "open_check": "apply_now"
+    },
     {
       "job_id": "eD94AAg7oeg=",
       "label": "Ashburn VA Bilingual",
@@ -1945,19 +1987,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "SXcsJVVne-U=",
-      "label": "Newton MA Financial Services Representative",
-      "title": "Financial Services Representative",
-      "city": "Newton",
-      "state": "MA",
-      "slug": "newton-ma-financial-services-rep",
-      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "qA1Q6bJyfYY=",
       "label": "Houston TX Sales",
       "title": "Outside Sales Representative",
@@ -1979,6 +2008,19 @@
       "slug": "sylvania-oh-commercial-sales",
       "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "SXcsJVVne-U=",
+      "label": "Newton MA Financial Services Representative",
+      "title": "Financial Services Representative",
+      "city": "Newton",
+      "state": "MA",
+      "slug": "newton-ma-financial-services-rep",
+      "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2753,7 +2795,7 @@
   ],
   "job_pages": [
     {
-      "job_id": "roundup-atlanta-20261229",
+      "job_id": "roundup-minneapolis-20261230",
       "slug": "role-roundu",
       "url": "https://insurancecareershub.com/j/role-roundu/",
       "filled": true,
@@ -2761,7 +2803,29 @@
       "title": "",
       "og_image": "https://insurancecareershub.com/assets/og.jpg",
       "fb_tracked": "",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
+    },
+    {
+      "job_id": "BdiZM94JGSs=",
+      "slug": "ooltewah-tn-insurance-account-representative",
+      "url": "https://insurancecareershub.com/j/ooltewah-tn-insurance-account-representative/",
+      "filled": false,
+      "label": "Ooltewah TN Account Rep",
+      "title": "Insurance Account Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/ooltewah-tn-insurance-account-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/BdiZM94JGSs=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-30"
+    },
+    {
+      "job_id": "xdZp75eDPIw=",
+      "slug": "melbourne-fl-sales-representative",
+      "url": "https://insurancecareershub.com/j/melbourne-fl-sales-representative/",
+      "filled": false,
+      "label": "Melbourne FL Sales",
+      "title": "Sales Representative",
+      "og_image": "https://insurancecareershub.com/assets/jobs/melbourne-fl-sales-representative.jpg",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/xdZp75eDPIw=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
+      "date": "2026-12-30"
     },
     {
       "job_id": "eD94AAg7oeg=",
