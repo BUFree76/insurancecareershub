@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T12:58:24-06:00",
-  "updated_label": "2026-12-31 12:58 PM CT",
-  "count": 177,
+  "updated": "2026-12-31T13:05:08-06:00",
+  "updated_label": "2026-12-31 1:05 PM CT",
+  "count": 178,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -23,11 +23,6 @@
     {
       "job_id": "roundup-coloradosprings-20261231",
       "label": "Role",
-      "reason": "redirect:https://staffmyagency.com/"
-    },
-    {
-      "job_id": "gh1HBqEftvI=",
-      "label": "Gulfport MS Sales",
       "reason": "redirect:https://staffmyagency.com/"
     },
     {
@@ -238,6 +233,11 @@
     {
       "job_id": "ZtADWe7gRl4=",
       "label": "Silver Spring MD Bilingual CSR",
+      "reason": "apply_now; not in live ICH feed"
+    },
+    {
+      "job_id": "1X1710X-WhQ=",
+      "label": "Centennial CO Sales & Service",
       "reason": "apply_now; not in live ICH feed"
     },
     {
@@ -533,6 +533,19 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/taHpWXGe42M=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-12-31",
       "ig_url": "https://www.instagram.com/p/DhnyGw-jpeT/",
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "gh1HBqEftvI=",
+      "label": "Gulfport MS Sales",
+      "title": "Sales Representative",
+      "city": "Gulfport",
+      "state": "MS",
+      "slug": "gulfport-ms-sales-representative",
+      "job_page": "https://insurancecareershub.com/j/gulfport-ms-sales-representative/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/gh1HBqEftvI=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-12-31",
+      "ig_url": "https://www.instagram.com/p/Dhn645dDZj9/",
       "open_check": "apply_now"
     },
     {
@@ -2018,32 +2031,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "wgy_D2ShBmo=",
-      "label": "Sylvania OH Sales",
-      "title": "Commercial Sales Specialist",
-      "city": "Sylvania",
-      "state": "OH",
-      "slug": "sylvania-oh-commercial-sales",
-      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "qA1Q6bJyfYY=",
-      "label": "Houston TX Sales",
-      "title": "Outside Sales Representative",
-      "city": "Houston",
-      "state": "TX",
-      "slug": "houston-tx-outside-sales",
-      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-11-23",
-      "ig_url": null,
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "nSY_6NEAaBU=",
       "label": "Staten Island NY Account Rep",
       "title": "Account Representative - State Farm Agent Team Member",
@@ -2057,6 +2044,19 @@
       "open_check": "apply_now"
     },
     {
+      "job_id": "wgy_D2ShBmo=",
+      "label": "Sylvania OH Sales",
+      "title": "Commercial Sales Specialist",
+      "city": "Sylvania",
+      "state": "OH",
+      "slug": "sylvania-oh-commercial-sales",
+      "job_page": "https://insurancecareershub.com/j/sylvania-oh-commercial-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/wgy_D2ShBmo=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
       "job_id": "SXcsJVVne-U=",
       "label": "Newton MA Financial Services Representative",
       "title": "Financial Services Representative",
@@ -2065,6 +2065,19 @@
       "slug": "newton-ma-financial-services-rep",
       "job_page": "https://insurancecareershub.com/j/newton-ma-financial-services-rep/",
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/SXcsJVVne-U=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
+      "date": "2026-11-23",
+      "ig_url": null,
+      "open_check": "apply_now"
+    },
+    {
+      "job_id": "qA1Q6bJyfYY=",
+      "label": "Houston TX Sales",
+      "title": "Outside Sales Representative",
+      "city": "Houston",
+      "state": "TX",
+      "slug": "houston-tx-outside-sales",
+      "job_page": "https://insurancecareershub.com/j/houston-tx-outside-sales/",
+      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/qA1Q6bJyfYY=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-11-23",
       "ig_url": null,
       "open_check": "apply_now"
@@ -2851,11 +2864,11 @@
       "job_id": "gh1HBqEftvI=",
       "slug": "gulfport-ms-sales-representative",
       "url": "https://insurancecareershub.com/j/gulfport-ms-sales-representative/",
-      "filled": true,
+      "filled": false,
       "label": "Gulfport MS Sales",
       "title": "Sales Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/gulfport-ms-sales-representative.jpg",
-      "fb_tracked": "",
+      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/gh1HBqEftvI=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-12-31"
     },
     {
