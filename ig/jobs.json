@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-31T13:05:08-06:00",
   "updated_label": "2026-12-31 1:05 PM CT",
-  "count": 178,
+  "count": 176,
   "ig_url": "https://insurancecareershub.com/ig/",
   "job_page_pattern": "https://insurancecareershub.com/j/<slug>/",
   "skipped": [
@@ -1628,19 +1628,6 @@
       "open_check": "apply_now"
     },
     {
-      "job_id": "3x86I4I1KfA=",
-      "label": "Jonesboro GA Bilingual",
-      "title": "Bilingual Sales Representative - Spanish",
-      "city": "Jonesboro",
-      "state": "GA",
-      "slug": "jonesboro-ga-bilingual-sales-rep",
-      "job_page": "https://insurancecareershub.com/j/jonesboro-ga-bilingual-sales-rep/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/3x86I4I1KfA=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-12-03",
-      "ig_url": "https://www.instagram.com/p/DgfRP3Rjbw-/",
-      "open_check": "apply_now"
-    },
-    {
       "job_id": "6jTc930sd-M=",
       "label": "Midland TX Sales",
       "title": "Insurance Sales Representative",
@@ -2717,19 +2704,6 @@
       "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/5K2tBr8fbLU=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
       "date": "2026-10-30",
       "ig_url": "https://www.instagram.com/p/DfIf6w8l9ve/",
-      "open_check": "apply_now"
-    },
-    {
-      "job_id": "WlsERxEEeU0=",
-      "label": "Tacoma WA Sales",
-      "title": "Insurance Sales Representative",
-      "city": "Tacoma",
-      "state": "WA",
-      "slug": "tacoma-wa",
-      "job_page": "https://insurancecareershub.com/j/tacoma-wa/",
-      "tracked_url": "https://staffmyagency.com/Main/ApplyForJob/WlsERxEEeU0=/suon7RAzw4M=?utm_source=ich_instagram&utm_campaign=jobpromo&utm_medium=bio_link",
-      "date": "2026-10-30",
-      "ig_url": "https://www.instagram.com/p/DfIc8vwl4DS/",
       "open_check": "apply_now"
     },
     {
@@ -3818,17 +3792,6 @@
       "date": "2026-12-03"
     },
     {
-      "job_id": "3x86I4I1KfA=",
-      "slug": "jonesboro-ga-bilingual-sales-rep",
-      "url": "https://insurancecareershub.com/j/jonesboro-ga-bilingual-sales-rep/",
-      "filled": false,
-      "label": "Jonesboro GA Bilingual",
-      "title": "Bilingual Sales Representative - Spanish",
-      "og_image": "https://insurancecareershub.com/assets/jobs/jonesboro-ga-bilingual-sales-rep.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/3x86I4I1KfA=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-12-03"
-    },
-    {
       "job_id": "6jTc930sd-M=",
       "slug": "midland-tx-insurance-sales-representative",
       "url": "https://insurancecareershub.com/j/midland-tx-insurance-sales-representative/",
@@ -4860,17 +4823,6 @@
       "title": "Insurance Account Representative",
       "og_image": "https://insurancecareershub.com/assets/jobs/cape-coral-fl.jpg",
       "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/5K2tBr8fbLU=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
-      "date": "2026-10-30"
-    },
-    {
-      "job_id": "WlsERxEEeU0=",
-      "slug": "tacoma-wa",
-      "url": "https://insurancecareershub.com/j/tacoma-wa/",
-      "filled": false,
-      "label": "Tacoma WA Sales",
-      "title": "Insurance Sales Representative",
-      "og_image": "https://insurancecareershub.com/assets/jobs/tacoma-wa.jpg",
-      "fb_tracked": "https://staffmyagency.com/Main/ApplyForJob/WlsERxEEeU0=/suon7RAzw4M=?utm_source=ich_facebook&utm_campaign=jobpromo&utm_medium=link_card",
       "date": "2026-10-30"
     },
     {
